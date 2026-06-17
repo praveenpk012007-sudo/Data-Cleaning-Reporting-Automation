@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Temp uploaded files
+data/uploaded_raw_data.csv
+
+# IDE settings
+.vscode/
+.idea/
+
+# Excel temporary/lock files
+~$*

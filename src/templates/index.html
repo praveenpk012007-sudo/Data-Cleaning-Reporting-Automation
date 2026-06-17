@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-950 text-slate-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity CleanFlow - Data Cleaning & Automation</title>
+    
+    <!-- Google Fonts & Tailwind CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {{
+            theme: {{
+                extend: {{
+                    fontFamily: {{
+                        sans: ['Inter', 'sans-serif'],
+                    }},
+                    colors: {{
+                        slate: {{
+                            950: '#030712',
+                            900: '#0b0f19',
+                            800: '#1e293b',
+                        }},
+                    }},
+                }}
+            }}
+        }}
+    </script>
+    
+    <style>
+        body {{
+            font-family: 'Inter', sans-serif;
+            background-color: #050811;
+            background-image: 
+                radial-gradient(at 10% 20%, rgba(139, 92, 246, 0.08) 0px, transparent 50%),
+                radial-gradient(at 90% 80%, rgba(59, 130, 246, 0.08) 0px, transparent 50%);
+        }}
+        .glass-card {{
+            background: rgba(17, 24, 39, 0.45);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }}
+        .glass-header {{
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }}
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+    <!-- Top Navigation Header -->
+    <header class="glass-header py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center space-x-3">
+            <div class="bg-gradient-to-tr from-violet-600 to-blue-500 w-10 h-10 rounded-xl flex items-center justify-center shadow-lg shadow-violet-500/20">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2z"></path>
+                </svg>
+            </div>
+            <div>
+                <h1 class="text-lg font-bold bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">Antigravity CleanFlow</h1>
+                <p class="text-xs text-slate-500">Automated Data Preprocessing & Analytics</p>
+            </div>
+        </div>
+        <div class="text-xs text-slate-400 font-mono hidden md:block">
+            Local Dev Server
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 w-full py-12 flex-grow flex flex-col justify-center space-y-10">
+        
+        <!-- Hero Title -->
+        <div class="text-center space-y-4">
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                Automate Your Data Cleaning <br>
+                <span class="bg-gradient-to-r from-violet-400 to-blue-500 bg-clip-text text-transparent">And Generate Instant Reports</span>
+            </h2>
+            <p class="text-slate-400 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+                Upload raw, messy csv datasets. Our automated pipeline will fix formatting, duplicates, missing cells, and negative quantities, and then generate styled Excel sheets and beautiful charts.
+            </p>
+        </div>
+
+        <!-- Forms Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Upload Box -->
+            <div class="p-8 rounded-2xl glass-card flex flex-col justify-between space-y-6">
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-2">Upload Raw CSV File</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Select any messy sales or transactional dataset to test the automated pipeline.</p>
+                </div>
+                
+                <form action="/clean" method="POST" enctype="multipart/form-data" class="space-y-4">
+                    <label class="border-2 border-dashed border-slate-700 hover:border-violet-500/60 rounded-xl p-6 flex flex-col items-center justify-center cursor-pointer transition bg-slate-900/40 hover:bg-slate-900/60 group">
+                        <svg class="w-10 h-10 text-slate-500 group-hover:text-violet-400 transition mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                        </svg>
+                        <span class="text-sm font-semibold text-slate-300">Choose CSV File</span>
+                        <span class="text-xs text-slate-500 mt-1">or drag and drop it here</span>
+                        <input type="file" name="file" accept=".csv" class="hidden" required onchange="this.form.submit()">
+                    </label>
+                </form>
+            </div>
+
+            <!-- Pre-generated Sample Box -->
+            <div class="p-8 rounded-2xl glass-card flex flex-col justify-between space-y-6 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-violet-600/10 to-blue-500/5 pointer-events-none"></div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-2">Run Clean on Mock Data</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        No CSV ready? Run the pipeline on the pre-generated mock data containing 1,000 messy transactions: duplicates, negative unit prices, and missing email/date formats.
+                    </p>
+                </div>
+                
+                <form action="/clean-sample" method="POST" class="w-full">
+                    <button type="submit" class="w-full py-4 bg-gradient-to-r from-violet-600 to-blue-500 hover:from-violet-500 hover:to-blue-400 text-white rounded-xl text-sm font-bold shadow-lg shadow-violet-600/20 hover:shadow-violet-500/30 transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                        <span>Run Sample Pipeline</span>
+                    </button>
+                </form>
+            </div>
+            
+        </div>
+
+        <!-- Pipeline Features Info -->
+        <div class="p-6 rounded-2xl glass-card grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="space-y-2">
+                <h4 class="text-xs font-semibold text-violet-400 uppercase tracking-wider">Duplicate Removal</h4>
+                <p class="text-slate-400 text-xs">Cleans transaction overlaps and row duplicates.</p>
+            </div>
+            <div class="space-y-2 border-l border-slate-900">
+                <h4 class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Null Imputation</h4>
+                <p class="text-slate-400 text-xs">Fills missing details using category medians/modes.</p>
+            </div>
+            <div class="space-y-2 border-l border-slate-900">
+                <h4 class="text-xs font-semibold text-emerald-400 uppercase tracking-wider">Formula Audit</h4>
+                <p class="text-slate-400 text-xs">Recalculates Revenue = Quantity * Unit Price.</p>
+            </div>
+            <div class="space-y-2 border-l border-slate-900">
+                <h4 class="text-xs font-semibold text-amber-400 uppercase tracking-wider">Standards Sync</h4>
+                <p class="text-slate-400 text-xs">Standardizes text case, email structures, and date formats.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-6 border-t border-slate-900 text-center text-xs text-slate-500">
+        Created by Antigravity AI Coding Assistant &bull; 2026
+    </footer>
+
+</body>
+</html>

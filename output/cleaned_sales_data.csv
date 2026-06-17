@@ -1,0 +1,978 @@
+Transaction ID,Order Date,Customer Name,Customer Email,Product Category,Product Name,Units Sold,Unit Price,Total Revenue,Region,Payment Method
+TXN-10001,2026-04-05,John Wilson,johnwilson@example.com,Clothing,Jacket,4,124.1,496.4,East,Cash
+TXN-10002,2025-07-13,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Dumbbells,8,157.88,1263.04,West,PayPal
+TXN-10003,2026-03-08,Michael Brown,michaelbrown@example.com,Clothing,Jeans,6,190.02,1140.12,East,Cash
+TXN-10004,2025-11-30,Michael Jones,michaeljones@example.com,Home & Kitchen,Toaster,6,14.82,88.92,North,Credit Card
+TXN-10005,2026-03-17,Jessica Jones,jessicajones@example.com,Clothing,Jacket,6,162.86,977.16,West,Cash
+TXN-10006,2025-06-05,Jane Davis,janedavis@example.com,Books,Cookbook,4,67.42,269.68,South,Debit Card
+TXN-10007,2025-09-15,John Johnson,johnjohnson@example.com,Home & Kitchen,Dinnerware Set,1,203.5,203.5,West,Debit Card
+TXN-10008,2025-04-14,David Rodriguez,davidrodriguez@example.com,Home & Kitchen,Air Fryer,10,113.72,1137.2,North,PayPal
+TXN-10009,2025-06-29,Robert Garcia,robertgarcia@example.com,Books,Cookbook,8,315.76,2526.08,South,Debit Card
+TXN-10010,2025-10-07,David Jones,davidjones@example.com,Home & Kitchen,Toaster,3,210.67,632.01,South,Credit Card
+TXN-10011,2025-03-01,Jessica Jones,jessicajones@example.com,Sports & Outdoors,Running Shoes,4,18.34,73.36,South,Debit Card
+TXN-10012,2025-05-28,Sarah Jones,sarahjones@example.com,Sports & Outdoors,Camping Tent,3,84.57,253.71,West,PayPal
+TXN-10013,2025-10-24,Michael Garcia,michaelgarcia@example.com,Books,Science Textbook,8,466.63,3733.04,North,Debit Card
+TXN-10015,2025-05-09,Emily Rodriguez,emilyrodriguez@example.com,Sports & Outdoors,Running Shoes,5,110.17,550.85,West,PayPal
+TXN-10016,2025-09-15,James Wilson,jameswilson@example.com,Clothing,Jeans,10,369.62,3696.2,South,Cash
+TXN-10017,2025-09-10,James Davis,jamesdavis@example.com,Sports & Outdoors,Yoga Mat,3,70.73,212.19,South,Credit Card
+TXN-10018,2026-04-23,Robert Garcia,robertgarcia@example.com,Sports & Outdoors,Yoga Mat,10,175.6,1756.0,North,Credit Card
+TXN-10019,2026-04-06,James Smith,jamessmith@example.com,Electronics,Wireless Headphones,8,356.32,2850.56,East,Credit Card
+TXN-10020,2025-06-09,James Johnson,jamesjohnson@example.com,Clothing,T-Shirt,4,270.92,1083.68,North,Cash
+TXN-10021,2025-09-14,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Coffee Maker,2,257.84,515.68,East,Debit Card
+TXN-10022,2026-04-21,Jane Rodriguez,janerodriguez@example.com,Books,Science Textbook,9,287.16,2584.44,North,Debit Card
+TXN-10023,2025-08-26,James Williams,jameswilliams@example.com,Home & Kitchen,Dinnerware Set,9,206.61,1859.49,North,Cash
+TXN-10024,2025-05-26,John Miller,johnmiller@example.com,Books,Cookbook,1,153.19,153.19,South,Credit Card
+TXN-10025,2025-05-29,Michael Jones,michaeljones@example.com,Sports & Outdoors,Yoga Mat,10,346.48,3464.8,East,Cash
+TXN-10026,2025-05-07,David Davis,daviddavis@example.com,Electronics,Wireless Headphones,4,427.17,1708.68,West,Cash
+TXN-10027,2025-04-12,James Garcia,jamesgarcia@example.com,Home & Kitchen,Dinnerware Set,4,12.64,50.56,North,Credit Card
+TXN-10028,2026-02-26,David Brown,davidbrown@example.com,Clothing,T-Shirt,10,283.73,2837.3,South,Cash
+TXN-10029,2026-04-06,David Williams,davidwilliams@example.com,Home & Kitchen,Coffee Maker,6,489.8,2938.8,West,PayPal
+TXN-10030,2025-02-15,David Williams,davidwilliams@example.com,Home & Kitchen,Dinnerware Set,3,291.66,874.98,West,Credit Card
+TXN-10031,2025-01-15,David Brown,davidbrown@example.com,Books,Self-Help Book,5,325.78,1628.9,West,Cash
+TXN-10032,2025-08-11,Jessica Rodriguez,jessicarodriguez@example.com,Clothing,Sneakers,8,146.77,1174.16,East,Cash
+TXN-10033,2025-07-04,Karen Rodriguez,karenrodriguez@example.com,Clothing,Sneakers,1,330.92,330.92,East,PayPal
+TXN-10034,2026-03-19,David Rodriguez,davidrodriguez@example.com,Clothing,Socks,7,292.75,2049.25,East,Credit Card
+TXN-10036,2025-02-16,Karen Davis,karendavis@example.com,Sports & Outdoors,Water Bottle,9,267.21,2404.89,North,Credit Card
+TXN-10037,2026-01-30,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Coffee Maker,7,104.04,728.28,West,Cash
+TXN-10038,2025-03-20,Robert Rodriguez,robertrodriguez@example.com,Clothing,Sneakers,2,199.7,399.4,East,Cash
+TXN-10039,2025-09-11,James Jones,jamesjones@example.com,Clothing,Sneakers,5,220.88,1104.4,North,Debit Card
+TXN-10040,2025-10-27,James Garcia,jamesgarcia@example.com,Sports & Outdoors,Water Bottle,7,451.29,3159.03,South,Debit Card
+TXN-10041,2025-06-13,John Jones,johnjones@example.com,Clothing,Jacket,8,77.17,617.36,South,PayPal
+TXN-10042,2025-07-06,Jane Johnson,janejohnson@example.com,Sports & Outdoors,Camping Tent,7,143.2,1002.4,North,Credit Card
+TXN-10043,2025-01-10,James Jones,jamesjones@example.com,Clothing,Socks,6,205.58,1233.48,North,Debit Card
+TXN-10044,2026-04-16,Sarah Brown,sarahbrown@example.com,Home & Kitchen,Air Fryer,8,426.57,3412.56,South,Credit Card
+TXN-10045,2025-04-10,Jane Davis,janedavis@example.com,Electronics,Laptop,10,128.88,1288.8,West,Cash
+TXN-10046,2026-03-15,Sarah Miller,sarahmiller@example.com,Home & Kitchen,Dinnerware Set,4,223.83,895.32,South,PayPal
+TXN-10047,2025-05-06,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Toaster,9,338.72,3048.48,East,Credit Card
+TXN-10048,2025-08-24,David Miller,davidmiller@example.com,Books,Self-Help Book,1,444.3,444.3,South,Credit Card
+TXN-10049,2025-11-26,David Jones,davidjones@example.com,Books,Biography,3,350.31,1050.93,South,Debit Card
+TXN-10050,2025-04-17,Robert Garcia,robertgarcia@example.com,Electronics,Laptop,4,229.06,916.24,South,PayPal
+TXN-10051,2026-02-25,Robert Rodriguez,robertrodriguez@example.com,Clothing,Socks,2,165.21,330.42,East,PayPal
+TXN-10052,2025-10-16,Karen Johnson,karenjohnson@example.com,Electronics,Wireless Headphones,10,85.84,858.4,West,Credit Card
+TXN-10053,2025-05-06,James Johnson,jamesjohnson@example.com,Sports & Outdoors,Running Shoes,2,296.65,593.3,North,PayPal
+TXN-10054,2026-03-16,John Brown,johnbrown@example.com,Electronics,Smartphone,4,486.43,1945.72,West,PayPal
+TXN-10055,2025-02-07,David Smith,davidsmith@example.com,Clothing,Jacket,4,448.75,1795.0,West,Debit Card
+TXN-10056,2025-09-10,Emily Davis,emilydavis@example.com,Electronics,Smartwatch,10,318.42,3184.2,East,Cash
+TXN-10057,2025-09-20,Karen Johnson,karenjohnson@example.com,Clothing,Sneakers,9,321.46,2893.14,South,Credit Card
+TXN-10058,2026-03-19,Robert Wilson,robertwilson@example.com,Sports & Outdoors,Running Shoes,7,320.38,2242.66,South,Cash
+TXN-10059,2025-02-24,Karen Garcia,karengarcia@example.com,Books,Science Textbook,8,394.07,3152.56,South,Credit Card
+TXN-10060,2025-11-02,Jane Miller,janemiller@example.com,Books,Fiction Novel,2,72.67,145.34,North,Debit Card
+TXN-10061,2025-01-07,Robert Garcia,robertgarcia@example.com,Home & Kitchen,Air Fryer,7,286.56,2005.92,East,Cash
+TXN-10062,2026-03-07,Robert Wilson,robertwilson@example.com,Sports & Outdoors,Running Shoes,4,68.73,274.92,West,Credit Card
+TXN-10063,2025-09-30,Jessica Garcia,jessicagarcia@example.com,Books,Fiction Novel,8,136.87,1094.96,East,PayPal
+TXN-10064,2025-12-16,David Miller,davidmiller@example.com,Home & Kitchen,Camping Tent,2,400.71,801.42,South,Credit Card
+TXN-10065,2026-03-18,Robert Williams,robertwilliams@example.com,Home & Kitchen,Dinnerware Set,8,92.88,743.04,South,Cash
+TXN-10066,2025-06-02,Jane Brown,janebrown@example.com,Clothing,Socks,5,454.45,2272.25,South,Cash
+TXN-10067,2026-01-31,David Garcia,davidgarcia@example.com,Sports & Outdoors,Running Shoes,2,303.3,606.6,North,Cash
+TXN-10068,2026-03-22,Jessica Jones,jessicajones@example.com,Home & Kitchen,Yoga Mat,10,495.64,4956.4,East,PayPal
+TXN-10069,2025-06-02,Emily Williams,emilywilliams@example.com,Electronics,Bluetooth Speaker,2,459.55,919.1,East,Debit Card
+TXN-10070,2025-04-26,James Davis,jamesdavis@example.com,Sports & Outdoors,Water Bottle,10,360.25,3602.5,West,Debit Card
+TXN-10071,2025-12-12,Jane Brown,janebrown@example.com,Books,Self-Help Book,9,52.38,471.42,East,Credit Card
+TXN-10072,2025-08-23,Karen Brown,karenbrown@example.com,Home & Kitchen,Dinnerware Set,10,288.26,2882.6,South,Cash
+TXN-10073,2026-04-11,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Water Bottle,9,469.81,4228.29,North,PayPal
+TXN-10074,2025-12-03,Jessica Rodriguez,jessicarodriguez@example.com,Sports & Outdoors,Camping Tent,3,379.45,1138.35,North,Debit Card
+TXN-10075,2025-08-10,James Jones,jamesjones@example.com,Home & Kitchen,Dinnerware Set,7,37.21,260.47,West,PayPal
+TXN-10076,2025-12-01,Jessica Jones,jessicajones@example.com,Home & Kitchen,Dinnerware Set,2,288.28,576.56,West,Cash
+TXN-10077,2025-04-10,Jessica Smith,jessicasmith@example.com,Clothing,Jeans,4,25.97,103.88,South,PayPal
+TXN-10078,2026-05-15,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Yoga Mat,3,413.69,1241.07,North,PayPal
+TXN-10079,2026-01-11,David Rodriguez,davidrodriguez@example.com,Sports & Outdoors,Water Bottle,5,257.47,1287.35,West,Debit Card
+TXN-10080,2025-01-15,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Running Shoes,4,205.03,820.12,West,Cash
+TXN-10081,2025-12-19,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Toaster,8,420.29,3362.32,North,PayPal
+TXN-10082,2025-09-12,Sarah Williams,sarahwilliams@example.com,Electronics,Laptop,4,383.94,1535.76,North,PayPal
+TXN-10083,2026-01-05,James Garcia,jamesgarcia@example.com,Books,Cookbook,7,151.64,1061.48,West,Credit Card
+TXN-10084,2025-06-23,Sarah Johnson,sarahjohnson@example.com,Clothing,Jeans,2,344.83,689.66,North,Cash
+TXN-10085,2025-11-28,David Johnson,davidjohnson@example.com,Home & Kitchen,Blender,2,270.62,541.24,East,Debit Card
+TXN-10086,2026-05-07,Anonymous Customer,anonymouscustomer@example.com,Clothing,Sneakers,5,237.85,1189.25,East,Debit Card
+TXN-10087,2026-04-29,Jessica Davis,jessicadavis@example.com,Home & Kitchen,Toaster,5,207.33,1036.65,North,PayPal
+TXN-10088,2025-01-11,Jane Johnson,janejohnson@example.com,Electronics,Smartphone,7,203.51,1424.57,East,Cash
+TXN-10089,2025-04-05,James Wilson,jameswilson@example.com,Books,Biography,8,43.87,350.96,North,Credit Card
+TXN-10090,2026-01-22,David Miller,davidmiller@example.com,Books,Cookbook,4,34.21,136.84,East,Debit Card
+TXN-10091,2025-04-13,Robert Jones,robertjones@example.com,Electronics,Smartphone,9,159.4,1434.6,West,Debit Card
+TXN-10092,2025-04-17,Jane Wilson,janewilson@example.com,Electronics,Smartphone,3,265.91,797.73,East,PayPal
+TXN-10093,2026-05-16,Michael Davis,michaeldavis@example.com,Clothing,Sneakers,1,297.73,297.73,North,PayPal
+TXN-10094,2025-08-15,Robert Davis,robertdavis@example.com,Sports & Outdoors,Yoga Mat,7,336.49,2355.43,West,Cash
+TXN-10095,2026-01-09,Emily Davis,emilydavis@example.com,Sports & Outdoors,Water Bottle,7,115.55,808.85,East,Cash
+TXN-10096,2025-04-05,Michael Davis,michaeldavis@example.com,Home & Kitchen,Bluetooth Speaker,7,483.28,3382.96,South,Cash
+TXN-10097,2025-08-05,James Johnson,jamesjohnson@example.com,Electronics,Smartwatch,1,131.03,131.03,South,PayPal
+TXN-10098,2025-11-10,David Brown,davidbrown@example.com,Books,Fiction Novel,3,123.36,370.08,West,Credit Card
+TXN-10099,2025-05-02,John Miller,johnmiller@example.com,Home & Kitchen,Air Fryer,4,20.07,80.28,North,Cash
+TXN-10100,2025-09-06,Emily Miller,emilymiller@example.com,Sports & Outdoors,Camping Tent,1,109.53,109.53,East,Debit Card
+TXN-10101,2025-02-10,Emily Miller,emilymiller@example.com,Sports & Outdoors,Running Shoes,5,325.85,1629.25,East,Credit Card
+TXN-10102,2025-07-15,Robert Brown,robertbrown@example.com,Electronics,Wireless Headphones,3,44.54,133.62,East,Cash
+TXN-10103,2025-03-22,Sarah Wilson,sarahwilson@example.com,Sports & Outdoors,Running Shoes,3,289.32,867.96,West,Debit Card
+TXN-10104,2025-11-04,Jessica Jones,jessicajones@example.com,Clothing,Jeans,9,164.35,1479.15,North,PayPal
+TXN-10105,2026-03-25,Emily Wilson,emilywilson@example.com,Clothing,Jeans,4,135.8,543.2,West,Debit Card
+TXN-10106,2025-12-07,David Smith,davidsmith@example.com,Sports & Outdoors,Camping Tent,7,314.94,2204.58,South,Credit Card
+TXN-10107,2026-05-07,David Jones,davidjones@example.com,Clothing,Socks,9,484.06,4356.54,South,Debit Card
+TXN-10108,2025-06-18,Sarah Williams,sarahwilliams@example.com,Books,Science Textbook,5,228.67,1143.35,North,Credit Card
+TXN-10109,2025-10-22,Karen Davis,karendavis@example.com,Home & Kitchen,Dinnerware Set,2,72.68,145.36,South,PayPal
+TXN-10110,2025-04-09,Sarah Davis,sarahdavis@example.com,Books,Fiction Novel,2,393.27,786.54,East,Debit Card
+TXN-10111,2025-09-30,James Williams,jameswilliams@example.com,Electronics,Laptop,1,480.06,480.06,South,Credit Card
+TXN-10112,2025-08-11,Emily Garcia,emilygarcia@example.com,Books,Science Textbook,1,154.82,154.82,East,Cash
+TXN-10113,2025-06-02,Emily Johnson,emilyjohnson@example.com,Electronics,Smartwatch,2,317.63,635.26,West,Cash
+TXN-10114,2025-10-13,Sarah Johnson,sarahjohnson@example.com,Books,Self-Help Book,7,216.69,1516.83,East,Cash
+TXN-10115,2025-09-15,Sarah Wilson,sarahwilson@example.com,Sports & Outdoors,Yoga Mat,3,56.12,168.36,North,PayPal
+TXN-10116,2026-03-03,Jessica Williams,jessicawilliams@example.com,Home & Kitchen,Coffee Maker,6,82.2,493.2,South,Cash
+TXN-10117,2025-01-12,Karen Jones,karenjones@example.com,Clothing,Sneakers,7,262.25,1835.75,North,Credit Card
+TXN-10118,2025-03-01,John Wilson,johnwilson@example.com,Sports & Outdoors,Running Shoes,2,441.5,883.0,South,Credit Card
+TXN-10119,2025-01-05,James Johnson,jamesjohnson@example.com,Sports & Outdoors,Camping Tent,9,225.54,2029.86,East,Credit Card
+TXN-10120,2025-07-30,John Wilson,johnwilson@example.com,Clothing,Jeans,9,248.8,2239.2,South,Cash
+TXN-10121,2025-09-15,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Water Bottle,9,488.23,4394.07,North,Credit Card
+TXN-10122,2025-03-19,David Davis,daviddavis@example.com,Home & Kitchen,Toaster,10,459.38,4593.8,West,Cash
+TXN-10123,2025-07-18,Jessica Wilson,jessicawilson@example.com,Home & Kitchen,Dinnerware Set,8,66.49,531.92,West,Cash
+TXN-10124,2025-09-18,John Wilson,johnwilson@example.com,Sports & Outdoors,Yoga Mat,1,278.93,278.93,East,Debit Card
+TXN-10125,2026-02-27,Sarah Wilson,sarahwilson@example.com,Books,Fiction Novel,6,418.67,2512.02,West,PayPal
+TXN-10126,2025-05-08,James Smith,jamessmith@example.com,Sports & Outdoors,Running Shoes,2,219.41,438.82,East,Cash
+TXN-10127,2026-03-22,Jane Smith,janesmith@example.com,Clothing,Jeans,7,363.21,2542.47,West,Debit Card
+TXN-10128,2025-09-15,Karen Brown,karenbrown@example.com,Clothing,Socks,9,24.17,217.53,North,Cash
+TXN-10129,2025-06-18,John Johnson,johnjohnson@example.com,Home & Kitchen,Toaster,4,115.28,461.12,North,Debit Card
+TXN-10130,2025-09-19,James Wilson,jameswilson@example.com,Home & Kitchen,Blender,1,366.43,366.43,West,PayPal
+TXN-10131,2026-01-11,Michael Williams,michaelwilliams@example.com,Electronics,Smartphone,1,234.97,234.97,East,Cash
+TXN-10132,2026-02-12,Sarah Wilson,sarahwilson@example.com,Home & Kitchen,Coffee Maker,2,152.97,305.94,North,PayPal
+TXN-10133,2026-05-02,Robert Jones,robertjones@example.com,Clothing,Sneakers,6,17.3,103.8,South,PayPal
+TXN-10134,2026-03-08,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Toaster,4,437.93,1751.72,East,Cash
+TXN-10135,2025-01-21,Sarah Garcia,sarahgarcia@example.com,Home & Kitchen,Toaster,1,295.65,295.65,East,PayPal
+TXN-10136,2025-08-19,James Miller,jamesmiller@example.com,Electronics,Smartphone,10,363.62,3636.2,South,PayPal
+TXN-10137,2026-03-20,Robert Miller,robertmiller@example.com,Sports & Outdoors,Dumbbells,8,172.68,1381.44,South,Cash
+TXN-10138,2025-01-21,Karen Davis,karendavis@example.com,Sports & Outdoors,Dumbbells,6,289.96,1739.76,North,Debit Card
+TXN-10139,2025-11-23,Michael Williams,michaelwilliams@example.com,Electronics,Wireless Headphones,6,200.43,1202.58,North,PayPal
+TXN-10140,2025-08-09,Karen Rodriguez,karenrodriguez@example.com,Clothing,Sneakers,4,138.33,553.32,West,Debit Card
+TXN-10141,2026-01-03,David Wilson,davidwilson@example.com,Electronics,Bluetooth Speaker,10,443.93,4439.3,East,PayPal
+TXN-10142,2026-05-13,Robert Smith,robertsmith@example.com,Home & Kitchen,Dinnerware Set,1,438.22,438.22,North,Credit Card
+TXN-10143,2025-03-18,Anonymous Customer,anonymouscustomer@example.com,Electronics,Smartphone,10,348.31,3483.1,North,Debit Card
+TXN-10144,2025-09-21,Michael Johnson,michaeljohnson@example.com,Home & Kitchen,Dinnerware Set,10,440.95,4409.5,South,Credit Card
+TXN-10145,2025-03-16,Emily Jones,emilyjones@example.com,Sports & Outdoors,Running Shoes,4,329.8,1319.2,West,Credit Card
+TXN-10146,2025-10-16,Michael Jones,michaeljones@example.com,Clothing,T-Shirt,7,357.61,2503.27,South,Credit Card
+TXN-10147,2026-02-10,David Miller,davidmiller@example.com,Home & Kitchen,Toaster,9,478.93,4310.37,South,Cash
+TXN-10148,2026-01-29,Jessica Wilson,jessicawilson@example.com,Home & Kitchen,Coffee Maker,9,270.62,2435.58,West,Cash
+TXN-10149,2025-07-13,Robert Jones,robertjones@example.com,Books,Fiction Novel,10,45.0,450.0,South,Debit Card
+TXN-10150,2025-02-08,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Yoga Mat,5,360.89,1804.45,East,Cash
+TXN-10151,2025-03-15,Sarah Jones,sarahjones@example.com,Home & Kitchen,Coffee Maker,1,149.6,149.6,North,PayPal
+TXN-10152,2026-01-18,Karen Rodriguez,karenrodriguez@example.com,Electronics,Smartphone,8,321.96,2575.68,North,Credit Card
+TXN-10153,2025-10-06,Karen Jones,karenjones@example.com,Books,Cookbook,4,201.34,805.36,East,Cash
+TXN-10154,2025-12-30,David Smith,davidsmith@example.com,Sports & Outdoors,Water Bottle,1,369.27,369.27,East,Credit Card
+TXN-10155,2025-05-27,Jessica Smith,jessicasmith@example.com,Books,Biography,1,384.02,384.02,North,PayPal
+TXN-10156,2025-01-18,James Jones,jamesjones@example.com,Home & Kitchen,Blender,10,136.08,1360.8,South,Debit Card
+TXN-10157,2025-09-05,Sarah Johnson,sarahjohnson@example.com,Sports & Outdoors,Dumbbells,7,239.99,1679.93,West,Cash
+TXN-10158,2026-04-20,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Yoga Mat,10,272.28,2722.8,West,Cash
+TXN-10159,2025-07-09,Emily Rodriguez,emilyrodriguez@example.com,Electronics,Laptop,3,239.81,719.43,South,PayPal
+TXN-10160,2025-11-05,Michael Smith,michaelsmith@example.com,Sports & Outdoors,Camping Tent,5,344.07,1720.35,North,Credit Card
+TXN-10161,2026-01-12,Anonymous Customer,anonymouscustomer@example.com,Electronics,Bluetooth Speaker,4,372.14,1488.56,West,Debit Card
+TXN-10162,2026-02-02,David Davis,daviddavis@example.com,Books,Science Textbook,10,270.63,2706.3,North,Cash
+TXN-10163,2026-02-23,Jane Brown,janebrown@example.com,Home & Kitchen,Blender,2,220.88,441.76,West,Credit Card
+TXN-10164,2025-08-26,Sarah Miller,sarahmiller@example.com,Clothing,Socks,3,403.17,1209.51,North,Cash
+TXN-10165,2025-12-31,James Smith,jamessmith@example.com,Books,Cookbook,5,263.61,1318.05,East,Credit Card
+TXN-10166,2025-09-02,Robert Garcia,robertgarcia@example.com,Electronics,Wireless Headphones,9,96.45,868.05,West,PayPal
+TXN-10167,2025-08-16,David Davis,daviddavis@example.com,Clothing,Jeans,7,390.52,2733.64,North,PayPal
+TXN-10168,2025-09-11,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Air Fryer,9,143.56,1292.04,South,Debit Card
+TXN-10169,2026-03-07,David Miller,davidmiller@example.com,Home & Kitchen,Coffee Maker,9,378.26,3404.34,South,Debit Card
+TXN-10170,2025-07-30,Emily Smith,emilysmith@example.com,Home & Kitchen,Air Fryer,9,458.55,4126.95,West,PayPal
+TXN-10171,2025-10-10,John Johnson,johnjohnson@example.com,Sports & Outdoors,Yoga Mat,5,205.1,1025.5,South,Cash
+TXN-10172,2025-02-11,Sarah Davis,sarahdavis@example.com,Clothing,Sneakers,8,183.68,1469.44,West,Cash
+TXN-10173,2026-01-06,Robert Brown,robertbrown@example.com,Books,Fiction Novel,9,490.23,4412.07,West,Debit Card
+TXN-10174,2026-04-21,Jane Davis,janedavis@example.com,Home & Kitchen,Air Fryer,7,353.0,2471.0,East,Cash
+TXN-10175,2025-04-20,Karen Wilson,karenwilson@example.com,Books,Cookbook,3,324.83,974.49,East,Credit Card
+TXN-10176,2025-12-27,John Garcia,johngarcia@example.com,Clothing,Sneakers,7,173.75,1216.25,South,Debit Card
+TXN-10177,2025-09-15,Emily Williams,emilywilliams@example.com,Sports & Outdoors,Camping Tent,4,150.37,601.48,North,Credit Card
+TXN-10178,2026-02-04,Jessica Davis,jessicadavis@example.com,Sports & Outdoors,Running Shoes,5,278.93,1394.65,North,PayPal
+TXN-10179,2025-03-30,Jessica Garcia,jessicagarcia@example.com,Home & Kitchen,Coffee Maker,6,421.07,2526.42,East,Credit Card
+TXN-10180,2026-01-05,Robert Miller,robertmiller@example.com,Home & Kitchen,Coffee Maker,9,115.43,1038.87,West,Cash
+TXN-10181,2025-09-26,Michael Miller,michaelmiller@example.com,Clothing,Socks,6,57.31,343.86,East,Debit Card
+TXN-10182,2025-06-10,Sarah Davis,sarahdavis@example.com,Books,Fiction Novel,8,323.67,2589.36,South,Debit Card
+TXN-10183,2025-11-06,Karen Jones,karenjones@example.com,Books,Self-Help Book,2,302.27,604.54,East,Credit Card
+TXN-10184,2026-01-11,David Williams,davidwilliams@example.com,Sports & Outdoors,Yoga Mat,8,240.38,1923.04,South,PayPal
+TXN-10185,2026-04-08,Emily Wilson,emilywilson@example.com,Home & Kitchen,Coffee Maker,4,40.29,161.16,East,Cash
+TXN-10186,2025-01-10,Jane Smith,janesmith@example.com,Clothing,Sneakers,3,278.84,836.52,North,PayPal
+TXN-10188,2026-03-03,Jane Davis,janedavis@example.com,Home & Kitchen,Air Fryer,4,369.88,1479.52,East,Cash
+TXN-10189,2025-08-29,Michael Williams,michaelwilliams@example.com,Sports & Outdoors,Water Bottle,1,145.47,145.47,South,PayPal
+TXN-10190,2025-11-30,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Yoga Mat,3,329.9,989.7,West,Credit Card
+TXN-10191,2025-07-16,Karen Jones,karenjones@example.com,Home & Kitchen,Toaster,3,117.87,353.61,West,Cash
+TXN-10192,2026-02-21,Michael Davis,michaeldavis@example.com,Sports & Outdoors,Dumbbells,5,53.19,265.95,East,Credit Card
+TXN-10193,2025-04-13,Jessica Smith,jessicasmith@example.com,Electronics,Smartphone,4,113.82,455.28,North,PayPal
+TXN-10194,2026-03-06,Karen Smith,karensmith@example.com,Electronics,Smartwatch,8,69.85,558.8,West,Credit Card
+TXN-10195,2025-09-01,David Garcia,davidgarcia@example.com,Electronics,Bluetooth Speaker,5,236.77,1183.85,North,Cash
+TXN-10196,2026-03-06,Michael Smith,michaelsmith@example.com,Books,Cookbook,5,346.28,1731.4,West,PayPal
+TXN-10197,2025-06-06,Jessica Smith,jessicasmith@example.com,Clothing,T-Shirt,6,237.33,1423.98,East,Credit Card
+TXN-10198,2025-12-18,Jane Garcia,janegarcia@example.com,Home & Kitchen,Toaster,8,250.21,2001.68,South,Debit Card
+TXN-10199,2025-02-13,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Yoga Mat,8,292.31,2338.48,North,Cash
+TXN-10200,2026-04-03,James Davis,jamesdavis@example.com,Books,Self-Help Book,4,248.21,992.84,South,Debit Card
+TXN-10201,2026-02-23,James Brown,jamesbrown@example.com,Electronics,Wireless Headphones,9,260.18,2341.62,East,Debit Card
+TXN-10202,2025-11-27,Jane Smith,janesmith@example.com,Home & Kitchen,Water Bottle,2,270.62,541.24,East,PayPal
+TXN-10203,2025-08-02,Karen Smith,karensmith@example.com,Electronics,Smartwatch,4,83.63,334.52,North,Debit Card
+TXN-10204,2025-07-07,John Miller,johnmiller@example.com,Books,Cookbook,7,490.28,3431.96,West,PayPal
+TXN-10205,2025-03-20,Sarah Smith,sarahsmith@example.com,Books,Cookbook,1,50.06,50.06,North,Cash
+TXN-10206,2025-01-23,James Rodriguez,jamesrodriguez@example.com,Clothing,Jacket,8,172.19,1377.52,North,PayPal
+TXN-10207,2025-10-23,David Wilson,davidwilson@example.com,Clothing,Sneakers,6,314.74,1888.44,East,Debit Card
+TXN-10208,2025-10-13,Karen Brown,karenbrown@example.com,Home & Kitchen,Blender,4,438.47,1753.88,West,Debit Card
+TXN-10210,2025-10-30,Michael Jones,michaeljones@example.com,Electronics,Smartphone,2,148.66,297.32,South,Cash
+TXN-10211,2025-04-15,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Air Fryer,3,450.81,1352.43,South,PayPal
+TXN-10212,2026-02-15,Robert Johnson,robertjohnson@example.com,Home & Kitchen,Blender,8,269.66,2157.28,North,PayPal
+TXN-10213,2025-07-09,Michael Garcia,michaelgarcia@example.com,Sports & Outdoors,Dumbbells,2,453.93,907.86,East,Cash
+TXN-10214,2025-09-28,Jessica Wilson,jessicawilson@example.com,Clothing,Socks,5,312.63,1563.15,East,Cash
+TXN-10215,2026-01-13,Sarah Rodriguez,sarahrodriguez@example.com,Sports & Outdoors,Dumbbells,5,278.93,1394.65,West,PayPal
+TXN-10216,2026-02-20,Jane Brown,janebrown@example.com,Clothing,Jacket,5,270.92,1354.6,South,Cash
+TXN-10217,2026-05-03,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Dinnerware Set,7,314.05,2198.35,South,PayPal
+TXN-10218,2025-07-01,David Jones,davidjones@example.com,Electronics,Smartphone,9,436.17,3925.53,East,Cash
+TXN-10219,2026-03-30,James Miller,jamesmiller@example.com,Sports & Outdoors,Yoga Mat,3,470.5,1411.5,West,Cash
+TXN-10220,2026-02-20,James Johnson,jamesjohnson@example.com,Electronics,Wireless Headphones,4,436.76,1747.04,South,Debit Card
+TXN-10221,2025-03-28,Michael Miller,michaelmiller@example.com,Home & Kitchen,Dinnerware Set,4,189.63,758.52,West,Cash
+TXN-10222,2026-01-19,Michael Rodriguez,michaelrodriguez@example.com,Books,Fiction Novel,3,249.72,749.16,South,Debit Card
+TXN-10223,2025-07-21,Jessica Rodriguez,jessicarodriguez@example.com,Home & Kitchen,Dinnerware Set,3,311.51,934.53,North,Credit Card
+TXN-10224,2025-09-15,James Garcia,jamesgarcia@example.com,Home & Kitchen,Coffee Maker,10,202.05,2020.5,North,Debit Card
+TXN-10225,2026-01-27,Emily Jones,emilyjones@example.com,Books,Cookbook,1,92.12,92.12,South,PayPal
+TXN-10226,2025-06-15,David Davis,daviddavis@example.com,Sports & Outdoors,Dumbbells,9,464.57,4181.13,East,Cash
+TXN-10227,2025-09-02,Jessica Miller,jessicamiller@example.com,Books,Cookbook,1,460.51,460.51,South,Cash
+TXN-10230,2025-06-02,James Miller,jamesmiller@example.com,Clothing,Jacket,10,179.73,1797.3,East,Cash
+TXN-10231,2026-02-25,Karen Garcia,karengarcia@example.com,Home & Kitchen,Coffee Maker,8,270.62,2164.96,North,Cash
+TXN-10232,2025-08-12,Robert Brown,robertbrown@example.com,Sports & Outdoors,Dumbbells,6,257.19,1543.14,East,Cash
+TXN-10233,2025-06-02,Emily Rodriguez,emilyrodriguez@example.com,Books,Self-Help Book,10,428.43,4284.3,South,Credit Card
+TXN-10235,2026-01-09,Jane Smith,janesmith@example.com,Electronics,Wireless Headphones,1,290.57,290.57,West,PayPal
+TXN-10236,2025-10-03,Emily Brown,emilybrown@example.com,Electronics,Wireless Headphones,6,39.6,237.6,North,Cash
+TXN-10237,2025-05-17,Jane Brown,janebrown@example.com,Home & Kitchen,Dinnerware Set,6,116.31,697.86,South,PayPal
+TXN-10238,2025-09-06,Michael Garcia,michaelgarcia@example.com,Books,Self-Help Book,7,223.08,1561.56,North,Debit Card
+TXN-10239,2025-04-25,Sarah Brown,sarahbrown@example.com,Clothing,T-Shirt,8,17.53,140.24,West,Debit Card
+TXN-10240,2026-04-17,James Rodriguez,jamesrodriguez@example.com,Home & Kitchen,Dinnerware Set,2,53.11,106.22,East,Debit Card
+TXN-10241,2025-04-19,Jessica Brown,jessicabrown@example.com,Books,Cookbook,1,343.03,343.03,North,Debit Card
+TXN-10242,2025-07-05,David Garcia,davidgarcia@example.com,Electronics,Laptop,5,456.47,2282.35,North,PayPal
+TXN-10243,2025-01-18,Jessica Johnson,jessicajohnson@example.com,Home & Kitchen,Blender,6,300.33,1801.98,East,Cash
+TXN-10244,2025-12-21,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Water Bottle,2,407.24,814.48,North,Cash
+TXN-10245,2025-08-26,Robert Wilson,robertwilson@example.com,Sports & Outdoors,Yoga Mat,4,252.77,1011.08,South,PayPal
+TXN-10246,2025-09-05,Sarah Smith,sarahsmith@example.com,Electronics,Bluetooth Speaker,1,93.66,93.66,West,Credit Card
+TXN-10247,2025-09-22,Sarah Brown,sarahbrown@example.com,Home & Kitchen,Toaster,8,40.2,321.6,South,Credit Card
+TXN-10248,2025-11-14,Emily Miller,emilymiller@example.com,Clothing,Sneakers,6,296.21,1777.26,North,Cash
+TXN-10249,2025-10-15,Jane Jones,janejones@example.com,Books,Self-Help Book,4,39.03,156.12,West,Debit Card
+TXN-10250,2025-09-15,John Wilson,johnwilson@example.com,Home & Kitchen,Blender,9,389.98,3509.82,West,Credit Card
+TXN-10251,2025-09-15,David Johnson,davidjohnson@example.com,Clothing,Sneakers,10,396.67,3966.7,South,Credit Card
+TXN-10252,2025-07-03,David Miller,davidmiller@example.com,Home & Kitchen,Dinnerware Set,6,132.53,795.18,East,Debit Card
+TXN-10253,2025-01-23,Jessica Johnson,jessicajohnson@example.com,Clothing,Socks,5,128.85,644.25,South,PayPal
+TXN-10254,2026-04-24,James Williams,jameswilliams@example.com,Home & Kitchen,Coffee Maker,9,483.93,4355.37,South,Credit Card
+TXN-10255,2025-02-22,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Toaster,9,369.63,3326.67,West,PayPal
+TXN-10256,2025-12-03,Karen Wilson,karenwilson@example.com,Home & Kitchen,Fiction Novel,9,477.98,4301.82,East,Cash
+TXN-10257,2026-01-17,Sarah Williams,sarahwilliams@example.com,Sports & Outdoors,Water Bottle,5,300.59,1502.95,South,Credit Card
+TXN-10258,2025-11-11,Jane Johnson,janejohnson@example.com,Books,Cookbook,3,174.15,522.45,North,Cash
+TXN-10259,2025-03-15,Karen Johnson,karenjohnson@example.com,Electronics,Bluetooth Speaker,9,273.52,2461.68,North,Credit Card
+TXN-10260,2025-07-27,Michael Brown,michaelbrown@example.com,Electronics,Smartphone,3,470.65,1411.95,South,Credit Card
+TXN-10261,2025-01-19,Michael Brown,michaelbrown@example.com,Books,Self-Help Book,10,48.01,480.1,East,Debit Card
+TXN-10262,2026-03-14,Jane Davis,janedavis@example.com,Home & Kitchen,Toaster,3,270.62,811.86,East,Cash
+TXN-10263,2026-05-07,Michael Johnson,michaeljohnson@example.com,Clothing,Socks,1,202.16,202.16,South,Debit Card
+TXN-10264,2025-08-12,John Davis,johndavis@example.com,Clothing,Jacket,1,270.92,270.92,South,Debit Card
+TXN-10265,2025-05-15,Sarah Johnson,sarahjohnson@example.com,Sports & Outdoors,Running Shoes,4,87.46,349.84,East,Credit Card
+TXN-10266,2025-06-04,Sarah Williams,sarahwilliams@example.com,Sports & Outdoors,Running Shoes,8,278.93,2231.44,South,PayPal
+TXN-10267,2025-09-15,Robert Brown,robertbrown@example.com,Clothing,Socks,9,331.48,2983.32,South,PayPal
+TXN-10268,2025-09-19,Jessica Rodriguez,jessicarodriguez@example.com,Electronics,Smartphone,6,474.37,2846.22,North,Debit Card
+TXN-10269,2025-07-20,Jane Rodriguez,janerodriguez@example.com,Electronics,Smartwatch,6,247.43,1484.58,East,Debit Card
+TXN-10270,2026-02-28,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Air Fryer,6,320.43,1922.58,East,Credit Card
+TXN-10271,2025-12-09,Robert Wilson,robertwilson@example.com,Home & Kitchen,Toaster,9,270.62,2435.58,East,PayPal
+TXN-10272,2025-11-18,David Jones,davidjones@example.com,Books,Fiction Novel,2,76.03,152.06,West,Cash
+TXN-10273,2025-11-01,Robert Miller,robertmiller@example.com,Electronics,Bluetooth Speaker,3,250.25,750.75,West,Debit Card
+TXN-10274,2026-02-08,Karen Smith,karensmith@example.com,Clothing,Jeans,7,422.66,2958.62,East,PayPal
+TXN-10275,2025-10-20,John Davis,johndavis@example.com,Clothing,Sneakers,3,199.15,597.45,East,Debit Card
+TXN-10276,2026-01-09,Jessica Garcia,jessicagarcia@example.com,Home & Kitchen,Dinnerware Set,6,335.35,2012.1,South,PayPal
+TXN-10277,2026-05-16,Sarah Miller,sarahmiller@example.com,Clothing,T-Shirt,8,197.32,1578.56,West,Credit Card
+TXN-10278,2025-03-08,Emily Miller,emilymiller@example.com,Clothing,Sneakers,4,428.54,1714.16,East,Credit Card
+TXN-10279,2025-03-15,Sarah Davis,sarahdavis@example.com,Electronics,Wireless Headphones,1,181.8,181.8,East,Cash
+TXN-10280,2026-04-21,Jessica Johnson,jessicajohnson@example.com,Electronics,Smartwatch,1,160.29,160.29,North,PayPal
+TXN-10281,2025-05-05,Sarah Rodriguez,sarahrodriguez@example.com,Electronics,Wireless Headphones,2,430.09,860.18,West,Credit Card
+TXN-10282,2025-07-24,Michael Wilson,michaelwilson@example.com,Clothing,Socks,4,75.27,301.08,West,Credit Card
+TXN-10283,2025-10-07,John Jones,johnjones@example.com,Electronics,Bluetooth Speaker,2,79.99,159.98,East,PayPal
+TXN-10284,2026-03-13,Emily Miller,emilymiller@example.com,Sports & Outdoors,Camping Tent,4,165.96,663.84,North,PayPal
+TXN-10285,2025-07-02,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Blender,6,211.29,1267.74,South,Debit Card
+TXN-10286,2025-10-06,Sarah Jones,sarahjones@example.com,Home & Kitchen,Air Fryer,3,295.25,885.75,South,Cash
+TXN-10287,2026-01-14,Jessica Wilson,jessicawilson@example.com,Electronics,Smartphone,4,430.34,1721.36,South,Credit Card
+TXN-10288,2026-01-10,Sarah Garcia,sarahgarcia@example.com,Home & Kitchen,Dinnerware Set,8,155.29,1242.32,North,Credit Card
+TXN-10289,2025-07-20,Sarah Smith,sarahsmith@example.com,Books,Biography,1,393.36,393.36,South,Debit Card
+TXN-10290,2025-08-05,John Miller,johnmiller@example.com,Home & Kitchen,Socks,3,303.21,909.63,South,Cash
+TXN-10291,2026-03-16,David Wilson,davidwilson@example.com,Clothing,Sneakers,1,190.92,190.92,South,Credit Card
+TXN-10292,2026-05-07,David Williams,davidwilliams@example.com,Electronics,Smartwatch,6,250.25,1501.5,North,PayPal
+TXN-10293,2025-09-22,Emily Wilson,emilywilson@example.com,Electronics,Laptop,10,306.37,3063.7,East,Debit Card
+TXN-10294,2025-10-17,Jessica Smith,jessicasmith@example.com,Clothing,Jeans,8,283.36,2266.88,East,Cash
+TXN-10296,2026-03-23,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Coffee Maker,8,270.62,2164.96,South,PayPal
+TXN-10297,2025-07-27,John Jones,johnjones@example.com,Clothing,Sneakers,4,422.98,1691.92,East,Debit Card
+TXN-10298,2026-04-13,David Johnson,davidjohnson@example.com,Clothing,Socks,10,246.79,2467.9,East,Credit Card
+TXN-10299,2025-03-08,James Smith,jamessmith@example.com,Sports & Outdoors,Yoga Mat,5,391.49,1957.45,North,Debit Card
+TXN-10300,2025-12-11,David Wilson,davidwilson@example.com,Clothing,Jacket,4,167.73,670.92,East,PayPal
+TXN-10301,2025-09-13,Michael Williams,michaelwilliams@example.com,Home & Kitchen,Blender,6,319.81,1918.86,North,Cash
+TXN-10302,2026-04-27,Emily Rodriguez,emilyrodriguez@example.com,Home & Kitchen,Dinnerware Set,2,182.01,364.02,West,PayPal
+TXN-10303,2025-02-01,Michael Johnson,michaeljohnson@example.com,Clothing,Socks,5,248.63,1243.15,East,Cash
+TXN-10304,2026-04-13,David Williams,davidwilliams@example.com,Home & Kitchen,Toaster,9,290.98,2618.82,West,Credit Card
+TXN-10305,2025-05-08,John Miller,johnmiller@example.com,Clothing,Jeans,4,426.7,1706.8,East,Cash
+TXN-10306,2025-07-20,Sarah Jones,sarahjones@example.com,Clothing,T-Shirt,8,68.06,544.48,North,Debit Card
+TXN-10307,2026-03-05,David Smith,davidsmith@example.com,Electronics,Bluetooth Speaker,7,250.25,1751.75,South,Debit Card
+TXN-10308,2025-06-05,Michael Smith,michaelsmith@example.com,Home & Kitchen,Blender,10,319.84,3198.4,North,PayPal
+TXN-10309,2025-05-14,Anonymous Customer,anonymouscustomer@example.com,Clothing,Sneakers,1,451.67,451.67,North,Credit Card
+TXN-10310,2025-12-10,David Brown,davidbrown@example.com,Electronics,Smartwatch,4,311.04,1244.16,West,Credit Card
+TXN-10311,2026-04-16,Jane Jones,janejones@example.com,Books,Science Textbook,2,270.63,541.26,West,Debit Card
+TXN-10312,2025-09-29,Jessica Brown,jessicabrown@example.com,Home & Kitchen,Air Fryer,1,377.06,377.06,South,PayPal
+TXN-10313,2025-09-28,James Brown,jamesbrown@example.com,Home & Kitchen,Air Fryer,4,493.24,1972.96,North,PayPal
+TXN-10314,2025-09-18,Sarah Brown,sarahbrown@example.com,Sports & Outdoors,Running Shoes,10,81.36,813.6,East,PayPal
+TXN-10315,2025-02-20,Michael Rodriguez,michaelrodriguez@example.com,Electronics,Bluetooth Speaker,2,496.94,993.88,East,PayPal
+TXN-10316,2026-02-09,John Garcia,johngarcia@example.com,Sports & Outdoors,Water Bottle,10,116.88,1168.8,East,Debit Card
+TXN-10318,2025-09-15,Michael Garcia,michaelgarcia@example.com,Sports & Outdoors,Water Bottle,10,428.28,4282.8,South,Credit Card
+TXN-10319,2025-08-05,Jane Wilson,janewilson@example.com,Clothing,Socks,9,283.14,2548.26,East,Cash
+TXN-10320,2025-06-09,Jessica Johnson,jessicajohnson@example.com,Electronics,Wireless Headphones,4,380.35,1521.4,South,Credit Card
+TXN-10321,2025-02-06,Michael Brown,michaelbrown@example.com,Home & Kitchen,Toaster,7,275.29,1927.03,West,Cash
+TXN-10322,2025-08-07,Karen Davis,karendavis@example.com,Home & Kitchen,Coffee Maker,8,124.67,997.36,South,PayPal
+TXN-10323,2025-06-15,Emily Miller,emilymiller@example.com,Sports & Outdoors,Yoga Mat,7,301.05,2107.35,East,Cash
+TXN-10324,2025-01-03,Michael Miller,michaelmiller@example.com,Home & Kitchen,Coffee Maker,4,495.04,1980.16,East,Credit Card
+TXN-10325,2025-09-15,Emily Williams,emilywilliams@example.com,Electronics,Laptop,10,20.1,201.0,North,Cash
+TXN-10326,2025-02-07,James Brown,jamesbrown@example.com,Books,Fiction Novel,6,138.2,829.2,East,PayPal
+TXN-10327,2025-05-15,John Johnson,johnjohnson@example.com,Books,Biography,7,256.98,1798.86,East,Debit Card
+TXN-10328,2025-08-21,Emily Miller,emilymiller@example.com,Books,Fiction Novel,10,221.53,2215.3,South,Debit Card
+TXN-10329,2026-02-20,Sarah Williams,sarahwilliams@example.com,Home & Kitchen,Air Fryer,3,151.97,455.91,East,Debit Card
+TXN-10330,2025-01-08,David Miller,davidmiller@example.com,Electronics,Smartwatch,5,184.65,923.25,South,Cash
+TXN-10331,2025-08-01,Karen Brown,karenbrown@example.com,Books,Fiction Novel,8,439.06,3512.48,West,Cash
+TXN-10332,2026-03-15,James Garcia,jamesgarcia@example.com,Home & Kitchen,Coffee Maker,10,43.46,434.6,North,Credit Card
+TXN-10333,2025-12-26,Michael Davis,michaeldavis@example.com,Clothing,Sneakers,9,110.77,996.93,North,Credit Card
+TXN-10336,2025-08-23,Jane Johnson,janejohnson@example.com,Sports & Outdoors,Camping Tent,9,92.62,833.58,North,PayPal
+TXN-10337,2025-01-18,David Smith,davidsmith@example.com,Sports & Outdoors,Dumbbells,9,405.16,3646.44,East,Debit Card
+TXN-10338,2025-06-29,James Smith,jamessmith@example.com,Electronics,Smartphone,7,288.46,2019.22,East,Debit Card
+TXN-10339,2025-05-02,Robert Wilson,robertwilson@example.com,Books,Science Textbook,9,42.56,383.04,South,Cash
+TXN-10340,2026-01-15,Michael Johnson,michaeljohnson@example.com,Electronics,Wireless Headphones,5,276.26,1381.3,West,PayPal
+TXN-10341,2025-11-28,David Rodriguez,davidrodriguez@example.com,Clothing,Jeans,5,286.47,1432.35,South,Debit Card
+TXN-10342,2025-05-17,Jessica Williams,jessicawilliams@example.com,Clothing,T-Shirt,9,430.71,3876.39,South,PayPal
+TXN-10343,2026-04-09,Emily Smith,emilysmith@example.com,Home & Kitchen,Dinnerware Set,3,192.76,578.28,South,Debit Card
+TXN-10344,2026-05-09,Jessica Garcia,jessicagarcia@example.com,Sports & Outdoors,Camping Tent,9,122.66,1103.94,South,Cash
+TXN-10345,2025-05-29,Emily Jones,emilyjones@example.com,Clothing,Jeans,9,138.71,1248.39,West,PayPal
+TXN-10346,2025-04-21,David Miller,davidmiller@example.com,Electronics,Laptop,6,451.71,2710.26,West,Debit Card
+TXN-10347,2025-10-30,Emily Williams,emilywilliams@example.com,Home & Kitchen,Toaster,2,205.89,411.78,East,Credit Card
+TXN-10348,2025-02-23,Sarah Davis,sarahdavis@example.com,Electronics,Wireless Headphones,9,45.5,409.5,North,Cash
+TXN-10349,2025-10-06,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Yoga Mat,10,438.94,4389.4,North,Debit Card
+TXN-10350,2026-02-25,Karen Garcia,karengarcia@example.com,Home & Kitchen,Dinnerware Set,6,307.32,1843.92,South,Credit Card
+TXN-10351,2025-08-24,Jane Rodriguez,janerodriguez@example.com,Clothing,T-Shirt,10,345.31,3453.1,South,PayPal
+TXN-10352,2025-09-15,Emily Smith,emilysmith@example.com,Books,Self-Help Book,4,256.4,1025.6,East,Credit Card
+TXN-10353,2025-06-05,David Smith,davidsmith@example.com,Home & Kitchen,Dinnerware Set,10,284.44,2844.4,West,Cash
+TXN-10354,2025-01-31,Emily Miller,emilymiller@example.com,Electronics,Wireless Headphones,1,250.25,250.25,East,PayPal
+TXN-10355,2025-12-01,Jane Garcia,janegarcia@example.com,Books,Cookbook,1,178.48,178.48,West,Debit Card
+TXN-10356,2025-03-31,Sarah Jones,sarahjones@example.com,Clothing,Jeans,3,385.49,1156.47,East,Cash
+TXN-10357,2025-03-22,Anonymous Customer,anonymouscustomer@example.com,Books,Self-Help Book,8,144.48,1155.84,East,Debit Card
+TXN-10358,2026-02-03,Jane Garcia,janegarcia@example.com,Home & Kitchen,Toaster,1,228.53,228.53,West,Cash
+TXN-10359,2026-01-28,Michael Miller,michaelmiller@example.com,Electronics,Smartphone,1,448.66,448.66,East,PayPal
+TXN-10360,2025-10-27,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Blender,7,214.57,1501.99,West,PayPal
+TXN-10361,2026-03-30,Michael Williams,michaelwilliams@example.com,Clothing,Socks,10,102.74,1027.4,North,Cash
+TXN-10362,2025-06-28,Robert Davis,robertdavis@example.com,Books,Cookbook,4,389.36,1557.44,South,PayPal
+TXN-10363,2025-08-13,Robert Miller,robertmiller@example.com,Electronics,Bluetooth Speaker,5,487.88,2439.4,North,Cash
+TXN-10364,2026-02-20,John Johnson,johnjohnson@example.com,Home & Kitchen,Blender,6,270.62,1623.72,East,Debit Card
+TXN-10365,2025-03-20,Karen Wilson,karenwilson@example.com,Electronics,Bluetooth Speaker,4,166.72,666.88,South,PayPal
+TXN-10366,2026-03-06,Jessica Rodriguez,jessicarodriguez@example.com,Home & Kitchen,Coffee Maker,9,359.6,3236.4,North,PayPal
+TXN-10367,2025-08-04,Michael Davis,michaeldavis@example.com,Electronics,Smartphone,2,101.94,203.88,South,PayPal
+TXN-10368,2026-01-21,Jane Smith,janesmith@example.com,Electronics,Bluetooth Speaker,8,18.74,149.92,North,Cash
+TXN-10369,2025-01-17,John Davis,johndavis@example.com,Books,Cookbook,2,198.35,396.7,South,PayPal
+TXN-10370,2025-05-05,Sarah Jones,sarahjones@example.com,Clothing,Socks,1,128.61,128.61,East,Credit Card
+TXN-10371,2025-10-15,Anonymous Customer,anonymouscustomer@example.com,Electronics,Wireless Headphones,10,410.78,4107.8,South,Credit Card
+TXN-10372,2025-04-12,John Williams,johnwilliams@example.com,Electronics,Smartwatch,2,250.25,500.5,North,Debit Card
+TXN-10373,2025-04-03,Karen Brown,karenbrown@example.com,Home & Kitchen,Air Fryer,5,428.98,2144.9,North,Credit Card
+TXN-10374,2025-05-08,Michael Johnson,michaeljohnson@example.com,Books,Science Textbook,10,366.81,3668.1,East,PayPal
+TXN-10375,2025-01-08,Anonymous Customer,anonymouscustomer@example.com,Books,Fiction Novel,6,87.47,524.82,West,Debit Card
+TXN-10376,2025-08-02,David Rodriguez,davidrodriguez@example.com,Clothing,Jeans,8,189.15,1513.2,South,PayPal
+TXN-10377,2025-10-29,Michael Wilson,michaelwilson@example.com,Sports & Outdoors,Camping Tent,2,27.94,55.88,West,Credit Card
+TXN-10378,2025-09-15,Jessica Wilson,jessicawilson@example.com,Electronics,Smartphone,1,351.14,351.14,South,Cash
+TXN-10379,2025-03-18,Emily Johnson,emilyjohnson@example.com,Home & Kitchen,Toaster,1,454.96,454.96,North,Cash
+TXN-10380,2025-06-08,David Wilson,davidwilson@example.com,Home & Kitchen,Blender,5,270.49,1352.45,East,Debit Card
+TXN-10381,2026-02-01,Sarah Rodriguez,sarahrodriguez@example.com,Home & Kitchen,Toaster,10,310.68,3106.8,East,PayPal
+TXN-10382,2025-07-13,John Garcia,johngarcia@example.com,Electronics,Smartphone,5,10.6,53.0,East,Credit Card
+TXN-10383,2025-09-21,Emily Miller,emilymiller@example.com,Books,Science Textbook,2,25.61,51.22,West,PayPal
+TXN-10384,2025-01-21,Anonymous Customer,anonymouscustomer@example.com,Books,Science Textbook,6,206.33,1237.98,North,Debit Card
+TXN-10385,2025-08-25,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Running Shoes,4,431.91,1727.64,South,Credit Card
+TXN-10386,2025-09-15,John Rodriguez,johnrodriguez@example.com,Sports & Outdoors,Dumbbells,7,494.94,3464.58,North,Debit Card
+TXN-10387,2025-05-08,James Williams,jameswilliams@example.com,Electronics,Laptop,2,281.35,562.7,North,PayPal
+TXN-10388,2026-01-04,Robert Wilson,robertwilson@example.com,Clothing,Socks,7,270.92,1896.44,East,Cash
+TXN-10389,2025-09-15,Karen Garcia,karengarcia@example.com,Books,Cookbook,5,236.44,1182.2,North,Cash
+TXN-10390,2025-10-17,Jessica Wilson,jessicawilson@example.com,Books,Self-Help Book,5,213.19,1065.95,West,PayPal
+TXN-10391,2025-04-17,Sarah Brown,sarahbrown@example.com,Clothing,Jeans,1,71.35,71.35,East,Debit Card
+TXN-10392,2025-10-08,Sarah Jones,sarahjones@example.com,Books,Fiction Novel,7,336.7,2356.9,East,PayPal
+TXN-10393,2026-02-18,James Davis,jamesdavis@example.com,Books,Self-Help Book,5,407.43,2037.15,East,PayPal
+TXN-10394,2025-07-23,Sarah Jones,sarahjones@example.com,Books,Self-Help Book,1,79.77,79.77,North,PayPal
+TXN-10395,2025-08-17,Jessica Williams,jessicawilliams@example.com,Electronics,Wireless Headphones,9,180.94,1628.46,West,Debit Card
+TXN-10396,2025-07-04,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Running Shoes,10,471.62,4716.2,West,Debit Card
+TXN-10397,2025-06-16,Michael Miller,michaelmiller@example.com,Clothing,Sneakers,1,127.15,127.15,North,Credit Card
+TXN-10398,2025-07-31,John Brown,johnbrown@example.com,Books,Self-Help Book,3,215.52,646.56,West,PayPal
+TXN-10399,2025-02-17,John Garcia,johngarcia@example.com,Electronics,Wireless Headphones,10,140.93,1409.3,East,Debit Card
+TXN-10400,2025-05-09,David Garcia,davidgarcia@example.com,Clothing,Sneakers,9,299.6,2696.4,North,Credit Card
+TXN-10401,2025-04-07,Robert Brown,robertbrown@example.com,Books,Biography,8,162.33,1298.64,East,PayPal
+TXN-10402,2025-08-17,David Garcia,davidgarcia@example.com,Sports & Outdoors,Running Shoes,3,400.34,1201.02,West,Cash
+TXN-10404,2025-05-21,Karen Miller,karenmiller@example.com,Books,Fiction Novel,8,141.54,1132.32,North,Debit Card
+TXN-10405,2025-05-11,Sarah Wilson,sarahwilson@example.com,Home & Kitchen,Blender,5,347.93,1739.65,North,Credit Card
+TXN-10406,2026-03-19,Jessica Johnson,jessicajohnson@example.com,Home & Kitchen,Blender,7,52.03,364.21,North,Cash
+TXN-10407,2026-02-04,Jane Smith,janesmith@example.com,Books,Cookbook,8,187.48,1499.84,South,Debit Card
+TXN-10408,2025-05-22,Robert Jones,robertjones@example.com,Electronics,Bluetooth Speaker,5,276.59,1382.95,South,Credit Card
+TXN-10409,2025-06-28,Sarah Williams,sarahwilliams@example.com,Electronics,Bluetooth Speaker,1,213.17,213.17,West,Credit Card
+TXN-10410,2025-09-15,Sarah Smith,sarahsmith@example.com,Electronics,Smartphone,1,163.64,163.64,West,Credit Card
+TXN-10412,2025-09-26,James Davis,jamesdavis@example.com,Electronics,Smartwatch,10,157.57,1575.7,North,PayPal
+TXN-10413,2025-10-21,Sarah Davis,sarahdavis@example.com,Sports & Outdoors,Water Bottle,5,42.17,210.85,South,Credit Card
+TXN-10414,2025-05-31,John Garcia,johngarcia@example.com,Clothing,Socks,4,489.42,1957.68,West,PayPal
+TXN-10415,2026-04-07,Robert Johnson,robertjohnson@example.com,Home & Kitchen,Coffee Maker,1,21.17,21.17,East,Cash
+TXN-10416,2026-03-08,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Camping Tent,7,163.79,1146.53,South,Cash
+TXN-10417,2026-03-15,Jessica Davis,jessicadavis@example.com,Electronics,Wireless Headphones,4,108.33,433.32,South,PayPal
+TXN-10418,2025-11-27,Emily Smith,emilysmith@example.com,Electronics,Laptop,1,383.77,383.77,North,Cash
+TXN-10419,2025-11-25,James Jones,jamesjones@example.com,Home & Kitchen,Toaster,3,158.5,475.5,East,PayPal
+TXN-10420,2026-03-12,Jane Johnson,janejohnson@example.com,Books,Fiction Novel,9,434.9,3914.1,West,Cash
+TXN-10421,2025-12-19,Emily Williams,emilywilliams@example.com,Clothing,Sneakers,8,176.22,1409.76,East,Debit Card
+TXN-10422,2025-07-24,David Davis,daviddavis@example.com,Electronics,Laptop,5,391.69,1958.45,West,Credit Card
+TXN-10423,2025-09-15,Emily Brown,emilybrown@example.com,Books,Cookbook,3,93.46,280.38,West,Debit Card
+TXN-10424,2025-01-23,David Garcia,davidgarcia@example.com,Electronics,Laptop,4,250.49,1001.96,East,PayPal
+TXN-10425,2025-02-08,Michael Garcia,michaelgarcia@example.com,Books,Science Textbook,8,347.57,2780.56,North,Credit Card
+TXN-10426,2025-02-11,Sarah Smith,sarahsmith@example.com,Sports & Outdoors,Camping Tent,8,445.63,3565.04,West,Credit Card
+TXN-10427,2025-12-25,Michael Rodriguez,michaelrodriguez@example.com,Clothing,Sneakers,3,11.22,33.66,North,Debit Card
+TXN-10428,2026-01-16,Robert Williams,robertwilliams@example.com,Books,Fiction Novel,9,498.72,4488.48,East,PayPal
+TXN-10429,2025-09-16,David Wilson,davidwilson@example.com,Home & Kitchen,Air Fryer,4,379.0,1516.0,South,Cash
+TXN-10430,2025-08-22,Karen Jones,karenjones@example.com,Home & Kitchen,Dinnerware Set,10,211.09,2110.9,North,Cash
+TXN-10431,2025-10-10,James Brown,jamesbrown@example.com,Home & Kitchen,Air Fryer,8,270.74,2165.92,North,Credit Card
+TXN-10432,2025-08-17,Emily Wilson,emilywilson@example.com,Clothing,Jacket,8,227.92,1823.36,West,Credit Card
+TXN-10433,2026-04-24,David Williams,davidwilliams@example.com,Home & Kitchen,Blender,8,293.91,2351.28,South,Debit Card
+TXN-10434,2025-02-04,Sarah Jones,sarahjones@example.com,Sports & Outdoors,Camping Tent,10,97.17,971.7,North,PayPal
+TXN-10435,2025-01-11,Karen Jones,karenjones@example.com,Sports & Outdoors,Yoga Mat,6,131.86,791.16,South,PayPal
+TXN-10436,2025-12-18,Jessica Rodriguez,jessicarodriguez@example.com,Sports & Outdoors,Dumbbells,8,339.85,2718.8,East,PayPal
+TXN-10437,2025-02-08,Michael Smith,michaelsmith@example.com,Home & Kitchen,Cookbook,8,97.14,777.12,East,Debit Card
+TXN-10438,2025-12-22,John Brown,johnbrown@example.com,Books,Self-Help Book,5,117.7,588.5,North,Debit Card
+TXN-10439,2025-02-07,David Garcia,davidgarcia@example.com,Sports & Outdoors,Dumbbells,9,409.91,3689.19,North,Credit Card
+TXN-10440,2025-05-01,Jessica Rodriguez,jessicarodriguez@example.com,Home & Kitchen,Air Fryer,3,348.41,1045.23,East,Credit Card
+TXN-10441,2026-03-23,John Miller,johnmiller@example.com,Electronics,Wireless Headphones,9,164.01,1476.09,North,Debit Card
+TXN-10442,2026-03-12,Jessica Wilson,jessicawilson@example.com,Books,Self-Help Book,10,273.22,2732.2,West,PayPal
+TXN-10443,2025-05-30,Jessica Williams,jessicawilliams@example.com,Books,Biography,3,56.6,169.8,North,Cash
+TXN-10444,2025-07-12,Michael Davis,michaeldavis@example.com,Electronics,Wireless Headphones,6,71.39,428.34,West,Cash
+TXN-10445,2025-08-24,David Miller,davidmiller@example.com,Sports & Outdoors,Yoga Mat,8,484.12,3872.96,East,Debit Card
+TXN-10446,2025-09-03,Robert Wilson,robertwilson@example.com,Books,Fiction Novel,10,431.56,4315.6,East,Cash
+TXN-10447,2026-01-21,Michael Davis,michaeldavis@example.com,Sports & Outdoors,Dumbbells,4,472.4,1889.6,South,Cash
+TXN-10448,2025-09-15,Karen Garcia,karengarcia@example.com,Electronics,Laptop,8,266.98,2135.84,West,PayPal
+TXN-10449,2025-04-11,David Miller,davidmiller@example.com,Electronics,Bluetooth Speaker,9,279.25,2513.25,West,Credit Card
+TXN-10450,2025-10-10,David Smith,davidsmith@example.com,Sports & Outdoors,Camping Tent,5,278.93,1394.65,East,Credit Card
+TXN-10451,2025-04-07,Jessica Johnson,jessicajohnson@example.com,Home & Kitchen,Self-Help Book,5,329.76,1648.8,North,Debit Card
+TXN-10452,2025-08-27,Sarah Garcia,sarahgarcia@example.com,Electronics,Wireless Headphones,1,240.87,240.87,East,Cash
+TXN-10453,2026-01-19,Jessica Miller,jessicamiller@example.com,Sports & Outdoors,Dumbbells,2,457.5,915.0,East,Debit Card
+TXN-10454,2025-11-10,James Wilson,jameswilson@example.com,Sports & Outdoors,Running Shoes,10,482.19,4821.9,North,PayPal
+TXN-10456,2025-01-23,Michael Garcia,michaelgarcia@example.com,Electronics,Smartphone,1,60.55,60.55,North,Debit Card
+TXN-10457,2025-01-29,Jessica Garcia,jessicagarcia@example.com,Home & Kitchen,Toaster,6,67.18,403.08,North,Debit Card
+TXN-10458,2025-12-18,James Wilson,jameswilson@example.com,Home & Kitchen,Coffee Maker,6,180.43,1082.58,East,Cash
+TXN-10459,2025-11-07,Karen Rodriguez,karenrodriguez@example.com,Clothing,Sneakers,5,252.7,1263.5,West,Cash
+TXN-10460,2025-07-05,Robert Miller,robertmiller@example.com,Electronics,Bluetooth Speaker,5,183.12,915.6,North,Cash
+TXN-10461,2025-02-14,Emily Brown,emilybrown@example.com,Sports & Outdoors,Dumbbells,1,363.82,363.82,South,Credit Card
+TXN-10462,2026-03-22,Karen Wilson,karenwilson@example.com,Books,Fiction Novel,9,405.62,3650.58,South,Debit Card
+TXN-10463,2025-08-22,Jane Miller,janemiller@example.com,Books,Biography,9,437.61,3938.49,East,PayPal
+TXN-10464,2025-01-09,Jane Smith,janesmith@example.com,Books,Self-Help Book,3,308.8,926.4,East,Cash
+TXN-10465,2025-07-29,Jane Smith,janesmith@example.com,Electronics,Laptop,10,419.26,4192.6,South,Debit Card
+TXN-10466,2025-02-09,Sarah Williams,sarahwilliams@example.com,Home & Kitchen,Jacket,9,201.11,1809.99,South,Cash
+TXN-10467,2026-03-09,David Jones,davidjones@example.com,Books,Self-Help Book,3,336.83,1010.49,North,Debit Card
+TXN-10468,2026-02-13,Robert Jones,robertjones@example.com,Home & Kitchen,Air Fryer,5,283.76,1418.8,East,Credit Card
+TXN-10469,2026-01-01,David Rodriguez,davidrodriguez@example.com,Books,Fiction Novel,1,450.77,450.77,East,Cash
+TXN-10470,2026-01-19,Michael Smith,michaelsmith@example.com,Home & Kitchen,Coffee Maker,6,132.41,794.46,East,Debit Card
+TXN-10471,2025-05-26,Michael Smith,michaelsmith@example.com,Clothing,Jacket,7,470.45,3293.15,South,PayPal
+TXN-10472,2025-03-15,Jessica Smith,jessicasmith@example.com,Electronics,Smartwatch,2,449.4,898.8,East,Cash
+TXN-10473,2025-02-06,James Jones,jamesjones@example.com,Books,Science Textbook,10,245.21,2452.1,North,Credit Card
+TXN-10474,2026-01-18,Emily Johnson,emilyjohnson@example.com,Clothing,T-Shirt,2,270.92,541.84,North,Credit Card
+TXN-10475,2025-12-22,Michael Johnson,michaeljohnson@example.com,Clothing,Jacket,9,473.16,4258.44,South,Cash
+TXN-10476,2025-12-16,Jane Rodriguez,janerodriguez@example.com,Electronics,Smartphone,10,216.37,2163.7,East,Debit Card
+TXN-10477,2026-05-05,Jane Garcia,janegarcia@example.com,Books,Cookbook,2,466.54,933.08,South,Debit Card
+TXN-10478,2025-07-11,Robert Smith,robertsmith@example.com,Electronics,Smartphone,6,46.73,280.38,East,Cash
+TXN-10479,2026-04-06,Robert Jones,robertjones@example.com,Home & Kitchen,Blender,8,313.07,2504.56,South,Debit Card
+TXN-10480,2025-06-17,David Rodriguez,davidrodriguez@example.com,Sports & Outdoors,Camping Tent,7,368.12,2576.84,East,Credit Card
+TXN-10481,2025-06-30,James Davis,jamesdavis@example.com,Books,Fiction Novel,10,97.49,974.9,South,PayPal
+TXN-10482,2025-10-13,John Johnson,johnjohnson@example.com,Electronics,Bluetooth Speaker,6,319.81,1918.86,East,Debit Card
+TXN-10483,2025-09-08,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Air Fryer,1,19.71,19.71,East,PayPal
+TXN-10484,2025-07-16,Robert Smith,robertsmith@example.com,Books,Fiction Novel,3,269.49,808.47,West,PayPal
+TXN-10485,2025-11-29,Jessica Johnson,jessicajohnson@example.com,Books,Biography,5,156.22,781.1,West,PayPal
+TXN-10486,2025-05-08,Robert Wilson,robertwilson@example.com,Clothing,Sneakers,7,408.4,2858.8,South,PayPal
+TXN-10487,2025-09-15,David Johnson,davidjohnson@example.com,Home & Kitchen,Blender,6,162.44,974.64,West,Cash
+TXN-10488,2025-04-04,Jane Williams,janewilliams@example.com,Books,Fiction Novel,2,364.04,728.08,East,Cash
+TXN-10489,2025-01-11,Jane Miller,janemiller@example.com,Electronics,Laptop,2,250.25,500.5,West,Credit Card
+TXN-10490,2025-01-07,Jane Smith,janesmith@example.com,Clothing,Jacket,2,292.64,585.28,West,PayPal
+TXN-10491,2025-06-08,Karen Williams,karenwilliams@example.com,Sports & Outdoors,Camping Tent,6,481.43,2888.58,South,Credit Card
+TXN-10492,2025-07-27,Michael Johnson,michaeljohnson@example.com,Books,Biography,4,453.06,1812.24,South,Cash
+TXN-10493,2026-03-13,Jessica Garcia,jessicagarcia@example.com,Electronics,Laptop,3,333.99,1001.97,West,PayPal
+TXN-10494,2026-01-29,Jane Davis,janedavis@example.com,Sports & Outdoors,Yoga Mat,2,207.3,414.6,North,Debit Card
+TXN-10495,2026-03-18,David Johnson,davidjohnson@example.com,Clothing,Socks,9,354.25,3188.25,South,PayPal
+TXN-10496,2025-12-23,Jane Smith,janesmith@example.com,Books,Biography,8,271.78,2174.24,East,Debit Card
+TXN-10497,2026-02-23,David Garcia,davidgarcia@example.com,Clothing,Jacket,1,330.08,330.08,South,Cash
+TXN-10498,2025-05-06,Karen Johnson,karenjohnson@example.com,Home & Kitchen,Toaster,5,436.61,2183.05,West,Debit Card
+TXN-10499,2026-05-12,James Smith,jamessmith@example.com,Home & Kitchen,Air Fryer,8,182.32,1458.56,East,Cash
+TXN-10500,2025-09-21,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Air Fryer,10,115.68,1156.8,North,Cash
+TXN-10501,2025-02-09,Sarah Smith,sarahsmith@example.com,Books,Self-Help Book,3,400.06,1200.18,West,Debit Card
+TXN-10502,2025-09-25,Sarah Jones,sarahjones@example.com,Electronics,Bluetooth Speaker,8,237.93,1903.44,South,Cash
+TXN-10503,2026-03-30,Jane Jones,janejones@example.com,Sports & Outdoors,Water Bottle,3,495.2,1485.6,South,Cash
+TXN-10504,2025-04-24,James Brown,jamesbrown@example.com,Home & Kitchen,Toaster,4,87.34,349.36,East,Debit Card
+TXN-10505,2026-04-13,James Wilson,jameswilson@example.com,Sports & Outdoors,Running Shoes,4,102.78,411.12,North,PayPal
+TXN-10506,2025-10-31,Karen Wilson,karenwilson@example.com,Home & Kitchen,Toaster,1,33.08,33.08,East,Debit Card
+TXN-10507,2025-03-10,Emily Jones,emilyjones@example.com,Sports & Outdoors,Camping Tent,6,128.27,769.62,East,PayPal
+TXN-10508,2026-04-23,Sarah Miller,sarahmiller@example.com,Electronics,Bluetooth Speaker,8,285.41,2283.28,North,Credit Card
+TXN-10509,2026-02-26,Michael Johnson,michaeljohnson@example.com,Clothing,T-Shirt,9,270.92,2438.28,West,Debit Card
+TXN-10510,2026-01-15,Michael Davis,michaeldavis@example.com,Home & Kitchen,Toaster,8,109.21,873.68,West,Credit Card
+TXN-10511,2025-05-27,Jane Smith,janesmith@example.com,Electronics,Smartphone,10,72.8,728.0,North,Credit Card
+TXN-10512,2025-12-04,John Jones,johnjones@example.com,Electronics,Laptop,1,465.76,465.76,North,Cash
+TXN-10513,2025-09-12,Jane Rodriguez,janerodriguez@example.com,Books,Science Textbook,7,246.97,1728.79,East,Credit Card
+TXN-10514,2025-05-24,Karen Brown,karenbrown@example.com,Clothing,Jacket,5,483.35,2416.75,South,PayPal
+TXN-10515,2026-01-29,Sarah Williams,sarahwilliams@example.com,Electronics,Bluetooth Speaker,10,133.3,1333.0,East,Debit Card
+TXN-10516,2026-03-19,Sarah Smith,sarahsmith@example.com,Electronics,Wireless Headphones,4,95.47,381.88,East,PayPal
+TXN-10517,2025-01-01,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Yoga Mat,3,26.07,78.21,South,Debit Card
+TXN-10518,2025-04-14,Karen Williams,karenwilliams@example.com,Books,Cookbook,9,265.52,2389.68,East,Cash
+TXN-10519,2025-10-30,Robert Williams,robertwilliams@example.com,Clothing,Sneakers,10,240.71,2407.1,North,Cash
+TXN-10520,2026-05-01,David Brown,davidbrown@example.com,Home & Kitchen,Toaster,6,121.77,730.62,South,Credit Card
+TXN-10521,2026-01-08,Jane Jones,janejones@example.com,Home & Kitchen,Toaster,2,315.12,630.24,North,Debit Card
+TXN-10522,2025-11-09,Jessica Williams,jessicawilliams@example.com,Clothing,Jacket,7,210.07,1470.49,North,Credit Card
+TXN-10523,2026-04-17,Jane Davis,janedavis@example.com,Clothing,Jeans,6,239.69,1438.14,West,Cash
+TXN-10524,2025-12-15,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Water Bottle,8,473.94,3791.52,West,Credit Card
+TXN-10525,2026-04-30,Jessica Brown,jessicabrown@example.com,Books,Biography,2,434.69,869.38,South,Cash
+TXN-10526,2025-08-04,James Johnson,jamesjohnson@example.com,Home & Kitchen,Coffee Maker,1,36.74,36.74,North,Debit Card
+TXN-10527,2025-11-10,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Water Bottle,4,330.61,1322.44,South,PayPal
+TXN-10528,2026-01-06,Robert Davis,robertdavis@example.com,Home & Kitchen,Blender,8,435.66,3485.28,North,Cash
+TXN-10529,2026-04-19,Emily Davis,emilydavis@example.com,Electronics,Bluetooth Speaker,9,267.27,2405.43,East,Cash
+TXN-10530,2025-04-27,Karen Johnson,karenjohnson@example.com,Sports & Outdoors,Running Shoes,10,334.45,3344.5,North,Credit Card
+TXN-10531,2026-03-19,Sarah Garcia,sarahgarcia@example.com,Sports & Outdoors,Dumbbells,3,40.28,120.84,East,PayPal
+TXN-10532,2025-05-08,Sarah Davis,sarahdavis@example.com,Sports & Outdoors,Water Bottle,7,331.2,2318.4,East,Credit Card
+TXN-10533,2025-10-24,David Smith,davidsmith@example.com,Clothing,Jacket,9,414.52,3730.68,West,PayPal
+TXN-10534,2025-11-14,James Jones,jamesjones@example.com,Clothing,Jeans,1,113.15,113.15,West,Credit Card
+TXN-10535,2025-07-03,Robert Wilson,robertwilson@example.com,Books,Fiction Novel,5,482.89,2414.45,East,Credit Card
+TXN-10536,2025-09-15,John Davis,johndavis@example.com,Clothing,Jacket,3,426.02,1278.06,North,Debit Card
+TXN-10537,2025-10-31,Robert Brown,robertbrown@example.com,Sports & Outdoors,Camping Tent,7,252.75,1769.25,North,Cash
+TXN-10538,2025-05-09,Emily Williams,emilywilliams@example.com,Sports & Outdoors,Dumbbells,10,315.77,3157.7,West,Cash
+TXN-10539,2026-03-07,Jessica Jones,jessicajones@example.com,Books,Cookbook,4,310.49,1241.96,South,Credit Card
+TXN-10540,2025-03-05,Robert Davis,robertdavis@example.com,Electronics,Smartphone,2,42.8,85.6,East,Debit Card
+TXN-10541,2025-11-22,Sarah Wilson,sarahwilson@example.com,Home & Kitchen,Coffee Maker,8,275.15,2201.2,North,Credit Card
+TXN-10542,2025-05-14,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Yoga Mat,5,94.78,473.9,East,Cash
+TXN-10543,2026-02-28,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Smartwatch,10,117.76,1177.6,South,Cash
+TXN-10544,2025-05-29,James Brown,jamesbrown@example.com,Books,Cookbook,9,307.54,2767.86,East,PayPal
+TXN-10545,2025-03-14,Emily Brown,emilybrown@example.com,Books,Fiction Novel,8,471.28,3770.24,South,Debit Card
+TXN-10546,2025-01-28,Jessica Smith,jessicasmith@example.com,Sports & Outdoors,Water Bottle,1,429.85,429.85,East,Debit Card
+TXN-10547,2025-10-18,James Miller,jamesmiller@example.com,Electronics,Wireless Headphones,1,492.1,492.1,East,Credit Card
+TXN-10548,2025-01-07,Anonymous Customer,anonymouscustomer@example.com,Electronics,Laptop,5,471.63,2358.15,West,Cash
+TXN-10549,2026-02-06,Robert Jones,robertjones@example.com,Home & Kitchen,Dinnerware Set,6,484.1,2904.6,East,Credit Card
+TXN-10550,2025-10-26,Jane Davis,janedavis@example.com,Electronics,Smartwatch,7,67.55,472.85,East,PayPal
+TXN-10551,2026-05-08,Michael Wilson,michaelwilson@example.com,Clothing,Sneakers,6,20.08,120.48,South,Credit Card
+TXN-10552,2025-09-22,James Davis,jamesdavis@example.com,Books,Self-Help Book,3,416.58,1249.74,East,Credit Card
+TXN-10553,2026-01-13,Michael Brown,michaelbrown@example.com,Home & Kitchen,Air Fryer,7,173.32,1213.24,East,Cash
+TXN-10554,2025-03-06,Karen Williams,karenwilliams@example.com,Clothing,Socks,8,352.65,2821.2,West,Cash
+TXN-10555,2026-01-22,Karen Jones,karenjones@example.com,Clothing,Sneakers,4,477.78,1911.12,East,Debit Card
+TXN-10556,2025-07-15,Michael Wilson,michaelwilson@example.com,Electronics,Smartwatch,5,110.91,554.55,West,Credit Card
+TXN-10557,2025-12-14,Karen Jones,karenjones@example.com,Home & Kitchen,Toaster,2,55.21,110.42,North,Credit Card
+TXN-10558,2026-02-20,David Brown,davidbrown@example.com,Electronics,Smartphone,4,250.25,1001.0,East,Debit Card
+TXN-10559,2025-07-08,Sarah Jones,sarahjones@example.com,Books,Fiction Novel,5,418.17,2090.85,North,PayPal
+TXN-10560,2025-06-01,Michael Davis,michaeldavis@example.com,Books,Science Textbook,3,375.72,1127.16,South,Cash
+TXN-10561,2025-09-15,Sarah Davis,sarahdavis@example.com,Sports & Outdoors,Running Shoes,4,269.99,1079.96,East,Cash
+TXN-10562,2025-02-08,Karen Smith,karensmith@example.com,Home & Kitchen,Coffee Maker,3,121.28,363.84,South,Credit Card
+TXN-10563,2026-04-09,Jane Brown,janebrown@example.com,Sports & Outdoors,Water Bottle,9,53.28,479.52,South,Cash
+TXN-10564,2026-03-18,Robert Garcia,robertgarcia@example.com,Books,Biography,3,422.14,1266.42,North,Cash
+TXN-10565,2026-01-07,Karen Brown,karenbrown@example.com,Books,Cookbook,1,483.65,483.65,North,Credit Card
+TXN-10566,2025-05-25,James Wilson,jameswilson@example.com,Sports & Outdoors,Running Shoes,2,110.36,220.72,South,PayPal
+TXN-10567,2026-03-25,Karen Rodriguez,karenrodriguez@example.com,Sports & Outdoors,Camping Tent,5,125.18,625.9,East,PayPal
+TXN-10568,2026-01-12,Karen Jones,karenjones@example.com,Clothing,Sneakers,7,408.54,2859.78,North,Cash
+TXN-10569,2026-02-24,Robert Wilson,robertwilson@example.com,Clothing,Jeans,6,305.06,1830.36,West,Credit Card
+TXN-10570,2026-05-16,David Jones,davidjones@example.com,Sports & Outdoors,Water Bottle,5,349.3,1746.5,North,Debit Card
+TXN-10571,2025-03-14,Jane Williams,janewilliams@example.com,Sports & Outdoors,Water Bottle,4,50.37,201.48,East,Debit Card
+TXN-10572,2025-05-26,John Smith,johnsmith@example.com,Books,Science Textbook,10,30.28,302.8,South,Cash
+TXN-10573,2025-07-19,Jessica Smith,jessicasmith@example.com,Books,Self-Help Book,9,213.36,1920.24,East,Credit Card
+TXN-10574,2026-01-14,John Davis,johndavis@example.com,Electronics,Laptop,6,407.44,2444.64,North,Cash
+TXN-10575,2025-12-04,Jessica Wilson,jessicawilson@example.com,Sports & Outdoors,Water Bottle,10,330.74,3307.4,East,Credit Card
+TXN-10576,2026-02-10,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Water Bottle,8,379.99,3039.92,West,Cash
+TXN-10577,2025-03-22,Karen Jones,karenjones@example.com,Home & Kitchen,Dinnerware Set,9,310.95,2798.55,South,Debit Card
+TXN-10578,2025-06-26,Emily Jones,emilyjones@example.com,Books,Biography,3,19.21,57.63,West,Debit Card
+TXN-10579,2026-04-09,Emily Smith,emilysmith@example.com,Electronics,Laptop,7,499.24,3494.68,South,Debit Card
+TXN-10580,2025-08-06,David Jones,davidjones@example.com,Home & Kitchen,Toaster,6,444.06,2664.36,North,Credit Card
+TXN-10581,2025-07-17,Michael Garcia,michaelgarcia@example.com,Books,Cookbook,5,158.55,792.75,West,PayPal
+TXN-10582,2025-04-19,Sarah Miller,sarahmiller@example.com,Books,Self-Help Book,8,106.37,850.96,West,Credit Card
+TXN-10583,2025-01-30,Jane Jones,janejones@example.com,Books,Biography,7,70.39,492.73,North,PayPal
+TXN-10584,2026-03-10,Jane Wilson,janewilson@example.com,Home & Kitchen,Blender,8,496.48,3971.84,East,Cash
+TXN-10585,2025-09-15,Emily Miller,emilymiller@example.com,Books,Science Textbook,7,155.16,1086.12,East,Credit Card
+TXN-10586,2026-04-29,Jane Wilson,janewilson@example.com,Books,Self-Help Book,10,411.29,4112.9,East,Debit Card
+TXN-10587,2025-04-15,Michael Garcia,michaelgarcia@example.com,Books,Fiction Novel,5,268.71,1343.55,West,Cash
+TXN-10588,2025-01-10,Jane Johnson,janejohnson@example.com,Clothing,Jacket,6,483.76,2902.56,East,PayPal
+TXN-10589,2025-12-15,John Wilson,johnwilson@example.com,Clothing,Sneakers,3,331.84,995.52,South,Debit Card
+TXN-10590,2025-02-22,Jessica Smith,jessicasmith@example.com,Home & Kitchen,Dinnerware Set,9,289.05,2601.45,East,PayPal
+TXN-10592,2025-10-22,Jessica Garcia,jessicagarcia@example.com,Sports & Outdoors,Yoga Mat,1,113.03,113.03,North,PayPal
+TXN-10593,2026-03-01,Michael Smith,michaelsmith@example.com,Home & Kitchen,Coffee Maker,4,122.67,490.68,North,Cash
+TXN-10594,2025-06-07,Karen Rodriguez,karenrodriguez@example.com,Books,Science Textbook,8,364.34,2914.72,North,Credit Card
+TXN-10596,2025-03-11,John Miller,johnmiller@example.com,Home & Kitchen,Air Fryer,3,181.47,544.41,North,PayPal
+TXN-10597,2025-12-05,Robert Smith,robertsmith@example.com,Clothing,T-Shirt,2,401.92,803.84,North,Debit Card
+TXN-10598,2025-10-26,Sarah Rodriguez,sarahrodriguez@example.com,Sports & Outdoors,Dumbbells,10,350.31,3503.1,East,Credit Card
+TXN-10599,2026-02-19,Sarah Rodriguez,sarahrodriguez@example.com,Books,Fiction Novel,8,165.68,1325.44,North,Debit Card
+TXN-10600,2025-12-15,David Williams,davidwilliams@example.com,Clothing,Jacket,6,102.06,612.36,South,Credit Card
+TXN-10601,2025-08-15,Michael Rodriguez,michaelrodriguez@example.com,Sports & Outdoors,Yoga Mat,4,317.55,1270.2,West,Cash
+TXN-10602,2025-07-31,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Coffee Maker,7,452.92,3170.44,West,PayPal
+TXN-10603,2025-05-11,Jane Miller,janemiller@example.com,Home & Kitchen,Toaster,10,83.87,838.7,South,Cash
+TXN-10604,2025-12-07,Robert Miller,robertmiller@example.com,Electronics,Wireless Headphones,1,374.97,374.97,East,PayPal
+TXN-10605,2026-03-19,David Johnson,davidjohnson@example.com,Electronics,Laptop,4,196.38,785.52,North,Credit Card
+TXN-10606,2026-02-06,Anonymous Customer,anonymouscustomer@example.com,Books,Self-Help Book,3,432.31,1296.93,West,PayPal
+TXN-10607,2025-03-08,Emily Davis,emilydavis@example.com,Sports & Outdoors,Water Bottle,8,444.47,3555.76,South,Credit Card
+TXN-10608,2025-10-06,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Air Fryer,4,133.56,534.24,West,Cash
+TXN-10609,2025-04-20,Karen Davis,karendavis@example.com,Home & Kitchen,Toaster,3,12.39,37.17,East,Credit Card
+TXN-10610,2025-09-13,Karen Garcia,karengarcia@example.com,Home & Kitchen,Air Fryer,1,127.91,127.91,East,Cash
+TXN-10611,2026-02-17,James Brown,jamesbrown@example.com,Home & Kitchen,Air Fryer,10,326.0,3260.0,West,PayPal
+TXN-10612,2026-01-20,Jessica Johnson,jessicajohnson@example.com,Sports & Outdoors,Running Shoes,2,148.94,297.88,South,Debit Card
+TXN-10613,2025-01-04,Jane Rodriguez,janerodriguez@example.com,Home & Kitchen,Toaster,7,416.95,2918.65,North,PayPal
+TXN-10614,2026-04-21,David Brown,davidbrown@example.com,Electronics,Smartwatch,3,45.66,136.98,West,Debit Card
+TXN-10615,2025-12-03,Robert Rodriguez,robertrodriguez@example.com,Books,Cookbook,3,154.6,463.8,East,Cash
+TXN-10616,2026-03-31,Jessica Wilson,jessicawilson@example.com,Electronics,Smartwatch,3,274.86,824.58,North,Credit Card
+TXN-10617,2025-10-13,Robert Jones,robertjones@example.com,Sports & Outdoors,Dumbbells,10,473.71,4737.1,East,Debit Card
+TXN-10618,2025-09-15,John Wilson,johnwilson@example.com,Electronics,Bluetooth Speaker,1,201.84,201.84,North,Cash
+TXN-10619,2025-02-06,Michael Davis,michaeldavis@example.com,Sports & Outdoors,Yoga Mat,8,373.49,2987.92,West,PayPal
+TXN-10620,2025-08-23,Jessica Garcia,jessicagarcia@example.com,Books,Cookbook,7,433.1,3031.7,West,PayPal
+TXN-10621,2025-07-27,Anonymous Customer,anonymouscustomer@example.com,Electronics,Bluetooth Speaker,3,61.0,183.0,West,Debit Card
+TXN-10622,2026-01-15,Michael Miller,michaelmiller@example.com,Books,Self-Help Book,2,458.47,916.94,East,Credit Card
+TXN-10623,2025-02-12,Sarah Smith,sarahsmith@example.com,Sports & Outdoors,Yoga Mat,5,297.93,1489.65,South,Debit Card
+TXN-10624,2025-06-06,Sarah Johnson,sarahjohnson@example.com,Clothing,Socks,1,84.78,84.78,North,Cash
+TXN-10625,2026-01-03,Robert Garcia,robertgarcia@example.com,Sports & Outdoors,Water Bottle,7,486.0,3402.0,North,Credit Card
+TXN-10626,2025-08-31,Sarah Davis,sarahdavis@example.com,Clothing,Jeans,3,134.72,404.16,West,Credit Card
+TXN-10627,2025-07-18,Karen Rodriguez,karenrodriguez@example.com,Electronics,Smartphone,4,358.72,1434.88,North,Debit Card
+TXN-10628,2026-04-09,James Garcia,jamesgarcia@example.com,Electronics,Laptop,7,369.97,2589.79,South,Credit Card
+TXN-10629,2025-03-31,Karen Jones,karenjones@example.com,Electronics,Laptop,10,386.34,3863.4,West,PayPal
+TXN-10630,2025-01-12,Jane Brown,janebrown@example.com,Books,Self-Help Book,2,270.63,541.26,North,Cash
+TXN-10631,2025-10-18,Sarah Wilson,sarahwilson@example.com,Electronics,Laptop,9,42.94,386.46,West,Debit Card
+TXN-10632,2025-05-09,David Jones,davidjones@example.com,Sports & Outdoors,Yoga Mat,1,127.23,127.23,West,PayPal
+TXN-10633,2026-01-10,Jessica Miller,jessicamiller@example.com,Books,Fiction Novel,9,340.17,3061.53,South,PayPal
+TXN-10634,2025-07-25,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Dumbbells,3,486.46,1459.38,West,Cash
+TXN-10635,2025-06-17,James Garcia,jamesgarcia@example.com,Clothing,Sneakers,5,269.85,1349.25,North,PayPal
+TXN-10636,2025-05-05,Robert Davis,robertdavis@example.com,Electronics,Bluetooth Speaker,8,389.69,3117.52,South,Cash
+TXN-10637,2025-04-13,James Johnson,jamesjohnson@example.com,Clothing,Jeans,4,110.34,441.36,East,Credit Card
+TXN-10638,2025-11-23,James Davis,jamesdavis@example.com,Home & Kitchen,Jeans,4,217.51,870.04,South,Credit Card
+TXN-10639,2025-02-03,David Williams,davidwilliams@example.com,Home & Kitchen,Dinnerware Set,4,432.17,1728.68,North,Cash
+TXN-10640,2026-01-08,Jessica Miller,jessicamiller@example.com,Sports & Outdoors,Yoga Mat,4,82.7,330.8,South,PayPal
+TXN-10641,2026-01-05,John Rodriguez,johnrodriguez@example.com,Clothing,Jeans,10,402.14,4021.4,South,PayPal
+TXN-10642,2025-08-19,James Jones,jamesjones@example.com,Clothing,Jeans,8,339.78,2718.24,South,Credit Card
+TXN-10643,2026-05-15,Karen Miller,karenmiller@example.com,Books,Science Textbook,2,353.84,707.68,North,PayPal
+TXN-10644,2026-02-09,David Jones,davidjones@example.com,Books,Science Textbook,9,478.84,4309.56,South,Cash
+TXN-10645,2025-12-12,Sarah Davis,sarahdavis@example.com,Sports & Outdoors,Camping Tent,3,380.3,1140.9,North,Credit Card
+TXN-10646,2025-06-12,Robert Johnson,robertjohnson@example.com,Clothing,T-Shirt,7,185.68,1299.76,West,Debit Card
+TXN-10647,2026-03-17,Michael Wilson,michaelwilson@example.com,Books,Fiction Novel,8,447.63,3581.04,West,Credit Card
+TXN-10648,2025-12-19,Michael Williams,michaelwilliams@example.com,Books,Self-Help Book,5,67.02,335.1,North,Credit Card
+TXN-10649,2025-08-13,Sarah Smith,sarahsmith@example.com,Books,Science Textbook,1,71.05,71.05,North,Cash
+TXN-10650,2025-07-09,Michael Garcia,michaelgarcia@example.com,Sports & Outdoors,Water Bottle,9,278.93,2510.37,South,PayPal
+TXN-10651,2025-01-27,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Air Fryer,2,268.14,536.28,South,Cash
+TXN-10652,2025-12-09,Michael Davis,michaeldavis@example.com,Books,Fiction Novel,6,420.75,2524.5,West,Debit Card
+TXN-10653,2025-10-02,Emily Davis,emilydavis@example.com,Sports & Outdoors,Dumbbells,10,46.27,462.7,West,Credit Card
+TXN-10654,2026-03-27,Robert Wilson,robertwilson@example.com,Clothing,T-Shirt,4,56.15,224.6,West,Cash
+TXN-10655,2025-03-16,James Brown,jamesbrown@example.com,Books,Fiction Novel,7,237.73,1664.11,West,Cash
+TXN-10656,2025-01-19,Karen Rodriguez,karenrodriguez@example.com,Clothing,Jacket,9,161.77,1455.93,North,Credit Card
+TXN-10657,2025-02-09,Robert Williams,robertwilliams@example.com,Home & Kitchen,Air Fryer,8,40.78,326.24,West,Cash
+TXN-10658,2025-01-17,James Rodriguez,jamesrodriguez@example.com,Sports & Outdoors,Dumbbells,2,179.29,358.58,North,Credit Card
+TXN-10659,2025-09-13,Emily Smith,emilysmith@example.com,Home & Kitchen,Coffee Maker,8,43.58,348.64,West,Cash
+TXN-10660,2025-05-05,James Garcia,jamesgarcia@example.com,Sports & Outdoors,Water Bottle,5,129.17,645.85,East,Cash
+TXN-10661,2026-03-19,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Blender,5,445.66,2228.3,North,Credit Card
+TXN-10662,2025-12-23,John Johnson,johnjohnson@example.com,Clothing,Jacket,1,259.59,259.59,West,Debit Card
+TXN-10663,2025-11-08,Sarah Wilson,sarahwilson@example.com,Home & Kitchen,Dinnerware Set,2,120.08,240.16,East,PayPal
+TXN-10664,2026-02-16,Karen Smith,karensmith@example.com,Sports & Outdoors,Dumbbells,10,384.99,3849.9,West,Debit Card
+TXN-10665,2025-08-05,Michael Brown,michaelbrown@example.com,Home & Kitchen,Blender,5,405.27,2026.35,South,Cash
+TXN-10666,2026-05-09,Jessica Jones,jessicajones@example.com,Books,Self-Help Book,10,411.06,4110.6,South,Debit Card
+TXN-10667,2026-04-01,John Wilson,johnwilson@example.com,Home & Kitchen,Dinnerware Set,10,211.89,2118.9,West,Credit Card
+TXN-10668,2025-12-04,James Smith,jamessmith@example.com,Electronics,Wireless Headphones,5,24.8,124.0,North,PayPal
+TXN-10669,2025-09-22,David Rodriguez,davidrodriguez@example.com,Clothing,Jeans,6,355.15,2130.9,West,PayPal
+TXN-10670,2026-01-06,Sarah Rodriguez,sarahrodriguez@example.com,Home & Kitchen,Air Fryer,5,113.8,569.0,North,PayPal
+TXN-10671,2026-05-04,Robert Davis,robertdavis@example.com,Books,Self-Help Book,7,139.41,975.87,South,Debit Card
+TXN-10672,2025-10-25,Karen Johnson,karenjohnson@example.com,Books,Fiction Novel,3,132.02,396.06,West,PayPal
+TXN-10673,2025-09-29,Jessica Brown,jessicabrown@example.com,Home & Kitchen,Air Fryer,3,455.7,1367.1,West,Debit Card
+TXN-10674,2026-03-16,Emily Smith,emilysmith@example.com,Clothing,Jeans,4,120.71,482.84,North,Credit Card
+TXN-10675,2025-03-15,David Williams,davidwilliams@example.com,Electronics,Smartphone,5,31.56,157.8,South,Cash
+TXN-10676,2025-01-10,Jane Wilson,janewilson@example.com,Clothing,Jacket,8,346.5,2772.0,North,Cash
+TXN-10677,2026-01-16,Michael Johnson,michaeljohnson@example.com,Books,Self-Help Book,2,300.47,600.94,South,Debit Card
+TXN-10678,2025-01-09,Karen Williams,karenwilliams@example.com,Clothing,Jacket,1,353.71,353.71,East,Debit Card
+TXN-10679,2025-06-27,Karen Williams,karenwilliams@example.com,Home & Kitchen,Coffee Maker,2,149.48,298.96,North,Cash
+TXN-10680,2026-03-13,John Garcia,johngarcia@example.com,Electronics,Laptop,9,161.76,1455.84,North,Credit Card
+TXN-10681,2025-07-24,Sarah Williams,sarahwilliams@example.com,Clothing,Jeans,3,459.74,1379.22,West,Credit Card
+TXN-10682,2025-08-30,Robert Garcia,robertgarcia@example.com,Home & Kitchen,Coffee Maker,3,185.7,557.1,East,PayPal
+TXN-10683,2025-06-27,Michael Garcia,michaelgarcia@example.com,Sports & Outdoors,Dumbbells,5,223.5,1117.5,South,PayPal
+TXN-10684,2025-09-15,Jessica Wilson,jessicawilson@example.com,Electronics,Smartphone,4,339.66,1358.64,West,Cash
+TXN-10685,2025-07-20,Jessica Davis,jessicadavis@example.com,Sports & Outdoors,Dumbbells,7,89.35,625.45,South,Cash
+TXN-10686,2025-08-17,Jane Johnson,janejohnson@example.com,Clothing,Jacket,1,412.5,412.5,West,Credit Card
+TXN-10687,2026-03-08,David Johnson,davidjohnson@example.com,Electronics,Bluetooth Speaker,2,25.13,50.26,East,Credit Card
+TXN-10688,2025-01-21,Jessica Rodriguez,jessicarodriguez@example.com,Books,Biography,1,36.08,36.08,West,Debit Card
+TXN-10689,2026-01-07,Jessica Brown,jessicabrown@example.com,Books,Biography,4,79.69,318.76,West,Debit Card
+TXN-10690,2025-12-12,Robert Rodriguez,robertrodriguez@example.com,Electronics,Bluetooth Speaker,3,496.86,1490.58,North,Credit Card
+TXN-10691,2026-05-11,Sarah Smith,sarahsmith@example.com,Clothing,T-Shirt,4,470.15,1880.6,South,Debit Card
+TXN-10692,2026-04-25,Robert Williams,robertwilliams@example.com,Books,Science Textbook,6,80.31,481.86,West,Credit Card
+TXN-10693,2025-10-04,David Wilson,davidwilson@example.com,Home & Kitchen,Toaster,6,125.72,754.32,North,PayPal
+TXN-10694,2026-03-19,Emily Wilson,emilywilson@example.com,Home & Kitchen,Toaster,5,342.7,1713.5,West,PayPal
+TXN-10695,2026-05-11,Emily Wilson,emilywilson@example.com,Electronics,Smartphone,10,467.09,4670.9,East,Cash
+TXN-10696,2025-04-26,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Dinnerware Set,2,417.68,835.36,South,Debit Card
+TXN-10697,2025-01-05,James Davis,jamesdavis@example.com,Clothing,T-Shirt,8,414.88,3319.04,North,PayPal
+TXN-10698,2026-04-22,John Williams,johnwilliams@example.com,Electronics,Laptop,9,241.05,2169.45,West,Cash
+TXN-10699,2025-09-05,James Garcia,jamesgarcia@example.com,Books,Fiction Novel,1,424.81,424.81,East,Credit Card
+TXN-10700,2025-02-06,Emily Smith,emilysmith@example.com,Books,Science Textbook,4,392.16,1568.64,West,PayPal
+TXN-10701,2026-04-17,Robert Miller,robertmiller@example.com,Clothing,T-Shirt,7,380.69,2664.83,West,Debit Card
+TXN-10702,2026-03-17,Robert Wilson,robertwilson@example.com,Sports & Outdoors,Water Bottle,7,92.31,646.17,North,Cash
+TXN-10703,2025-10-21,John Rodriguez,johnrodriguez@example.com,Electronics,Bluetooth Speaker,7,39.38,275.66,East,Debit Card
+TXN-10704,2026-02-05,Karen Wilson,karenwilson@example.com,Sports & Outdoors,Yoga Mat,3,22.29,66.87,West,Cash
+TXN-10705,2025-12-21,David Brown,davidbrown@example.com,Electronics,Bluetooth Speaker,2,406.23,812.46,South,PayPal
+TXN-10706,2025-09-15,Karen Brown,karenbrown@example.com,Home & Kitchen,Dinnerware Set,7,492.12,3444.84,West,Cash
+TXN-10707,2025-12-24,Robert Williams,robertwilliams@example.com,Home & Kitchen,Blender,1,196.15,196.15,South,Credit Card
+TXN-10708,2025-02-25,Robert Smith,robertsmith@example.com,Home & Kitchen,Air Fryer,7,457.65,3203.55,South,Cash
+TXN-10709,2026-01-06,Robert Garcia,robertgarcia@example.com,Books,Biography,2,208.08,416.16,West,Credit Card
+TXN-10710,2025-10-04,Sarah Miller,sarahmiller@example.com,Sports & Outdoors,Camping Tent,5,282.53,1412.65,North,Credit Card
+TXN-10711,2026-03-02,David Miller,davidmiller@example.com,Home & Kitchen,Toaster,4,436.58,1746.32,North,Cash
+TXN-10712,2026-04-19,Karen Jones,karenjones@example.com,Books,Science Textbook,7,55.34,387.38,East,Credit Card
+TXN-10713,2026-05-07,Jane Davis,janedavis@example.com,Sports & Outdoors,Dumbbells,5,456.87,2284.35,East,Cash
+TXN-10714,2026-02-20,John Rodriguez,johnrodriguez@example.com,Sports & Outdoors,Dumbbells,5,231.07,1155.35,West,Cash
+TXN-10715,2025-02-25,Jessica Miller,jessicamiller@example.com,Sports & Outdoors,Water Bottle,4,165.65,662.6,East,Cash
+TXN-10716,2025-03-10,David Davis,daviddavis@example.com,Books,Cookbook,3,380.85,1142.55,North,Debit Card
+TXN-10717,2026-02-09,Sarah Johnson,sarahjohnson@example.com,Books,Science Textbook,7,420.55,2943.85,West,PayPal
+TXN-10718,2026-03-09,Jane Johnson,janejohnson@example.com,Clothing,Socks,6,257.72,1546.32,East,PayPal
+TXN-10719,2025-12-23,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Air Fryer,9,466.37,4197.33,South,Credit Card
+TXN-10720,2025-06-11,Jessica Smith,jessicasmith@example.com,Electronics,Smartwatch,4,372.71,1490.84,South,Cash
+TXN-10721,2025-08-04,John Brown,johnbrown@example.com,Clothing,Socks,10,274.79,2747.9,South,Debit Card
+TXN-10722,2025-01-04,James Miller,jamesmiller@example.com,Books,Science Textbook,9,104.13,937.17,South,Debit Card
+TXN-10723,2025-10-22,James Brown,jamesbrown@example.com,Home & Kitchen,Blender,6,134.8,808.8,West,Credit Card
+TXN-10724,2025-09-07,John Davis,johndavis@example.com,Books,Self-Help Book,7,285.46,1998.22,West,Debit Card
+TXN-10725,2026-03-20,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Dumbbells,5,412.02,2060.1,East,Cash
+TXN-10726,2026-04-08,David Smith,davidsmith@example.com,Books,Self-Help Book,3,317.51,952.53,North,Credit Card
+TXN-10727,2025-06-11,Karen Smith,karensmith@example.com,Electronics,Smartphone,4,76.66,306.64,East,Cash
+TXN-10728,2025-09-15,Michael Brown,michaelbrown@example.com,Clothing,T-Shirt,1,308.32,308.32,South,PayPal
+TXN-10729,2025-10-29,Jane Jones,janejones@example.com,Books,Fiction Novel,2,327.09,654.18,West,Debit Card
+TXN-10730,2026-02-16,Jessica Johnson,jessicajohnson@example.com,Electronics,Bluetooth Speaker,1,456.07,456.07,South,Cash
+TXN-10731,2026-01-18,Karen Johnson,karenjohnson@example.com,Home & Kitchen,Coffee Maker,1,437.33,437.33,East,PayPal
+TXN-10732,2025-04-02,Emily Jones,emilyjones@example.com,Sports & Outdoors,Dumbbells,2,25.85,51.7,North,PayPal
+TXN-10733,2026-02-18,David Wilson,davidwilson@example.com,Books,Science Textbook,7,134.2,939.4,East,Cash
+TXN-10734,2026-02-06,Emily Davis,emilydavis@example.com,Electronics,Smartwatch,8,123.32,986.56,North,Debit Card
+TXN-10735,2025-08-14,Sarah Davis,sarahdavis@example.com,Home & Kitchen,Dinnerware Set,6,497.54,2985.24,South,PayPal
+TXN-10736,2025-09-15,Sarah Wilson,sarahwilson@example.com,Home & Kitchen,Air Fryer,10,19.5,195.0,West,Debit Card
+TXN-10737,2026-02-09,Emily Rodriguez,emilyrodriguez@example.com,Sports & Outdoors,Running Shoes,8,323.36,2586.88,North,Debit Card
+TXN-10738,2025-05-07,Michael Brown,michaelbrown@example.com,Home & Kitchen,Dinnerware Set,8,316.93,2535.44,East,Cash
+TXN-10739,2025-11-12,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Toaster,10,270.62,2706.2,South,Credit Card
+TXN-10740,2025-02-25,David Miller,davidmiller@example.com,Electronics,Laptop,6,250.25,1501.5,South,Credit Card
+TXN-10741,2025-10-30,Michael Miller,michaelmiller@example.com,Sports & Outdoors,Camping Tent,5,409.64,2048.2,South,PayPal
+TXN-10742,2026-03-11,Sarah Davis,sarahdavis@example.com,Home & Kitchen,Yoga Mat,3,101.59,304.77,West,Credit Card
+TXN-10743,2026-05-03,Emily Johnson,emilyjohnson@example.com,Electronics,Smartwatch,1,250.25,250.25,South,Credit Card
+TXN-10744,2025-11-18,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Air Fryer,7,330.96,2316.72,South,Credit Card
+TXN-10745,2026-03-28,Jane Garcia,janegarcia@example.com,Books,Biography,10,270.63,2706.3,South,PayPal
+TXN-10746,2025-09-15,Robert Jones,robertjones@example.com,Electronics,Smartwatch,6,167.36,1004.16,South,PayPal
+TXN-10747,2025-12-26,Sarah Williams,sarahwilliams@example.com,Books,Cookbook,9,270.63,2435.67,North,Credit Card
+TXN-10748,2025-05-01,Jane Johnson,janejohnson@example.com,Clothing,Sneakers,7,151.95,1063.65,North,Debit Card
+TXN-10749,2025-03-26,Michael Johnson,michaeljohnson@example.com,Electronics,Smartphone,10,176.48,1764.8,West,Credit Card
+TXN-10750,2025-05-06,Karen Rodriguez,karenrodriguez@example.com,Electronics,Wireless Headphones,2,117.76,235.52,East,Cash
+TXN-10751,2025-02-18,Robert Garcia,robertgarcia@example.com,Clothing,Jeans,4,441.37,1765.48,North,PayPal
+TXN-10752,2025-11-17,John Rodriguez,johnrodriguez@example.com,Books,Biography,5,298.0,1490.0,South,PayPal
+TXN-10753,2025-09-22,David Jones,davidjones@example.com,Books,Fiction Novel,4,425.52,1702.08,West,PayPal
+TXN-10754,2025-04-26,David Williams,davidwilliams@example.com,Electronics,Laptop,10,127.63,1276.3,South,Credit Card
+TXN-10755,2026-01-09,Emily Miller,emilymiller@example.com,Books,Science Textbook,7,354.36,2480.52,West,Credit Card
+TXN-10756,2025-12-11,Karen Williams,karenwilliams@example.com,Clothing,Socks,1,161.68,161.68,East,Cash
+TXN-10757,2025-12-27,David Smith,davidsmith@example.com,Home & Kitchen,Dinnerware Set,2,311.98,623.96,East,Cash
+TXN-10758,2025-01-20,Michael Jones,michaeljones@example.com,Sports & Outdoors,Camping Tent,10,413.95,4139.5,East,Cash
+TXN-10759,2025-07-10,James Johnson,jamesjohnson@example.com,Clothing,Jeans,6,290.56,1743.36,North,Cash
+TXN-10760,2025-11-25,John Williams,johnwilliams@example.com,Electronics,Smartwatch,10,351.2,3512.0,East,Debit Card
+TXN-10761,2025-06-05,Jane Williams,janewilliams@example.com,Sports & Outdoors,Dumbbells,5,498.88,2494.4,North,Debit Card
+TXN-10762,2025-03-05,Jane Williams,janewilliams@example.com,Books,Self-Help Book,1,273.64,273.64,East,Cash
+TXN-10763,2026-04-18,Jessica Rodriguez,jessicarodriguez@example.com,Books,Fiction Novel,10,343.59,3435.9,South,Credit Card
+TXN-10764,2026-01-04,Anonymous Customer,anonymouscustomer@example.com,Books,Fiction Novel,5,61.46,307.3,South,Credit Card
+TXN-10765,2025-10-15,David Miller,davidmiller@example.com,Books,Fiction Novel,9,459.51,4135.59,West,Cash
+TXN-10766,2025-05-29,John Rodriguez,johnrodriguez@example.com,Electronics,Smartwatch,2,247.75,495.5,West,Debit Card
+TXN-10767,2026-01-07,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Dinnerware Set,6,175.27,1051.62,North,PayPal
+TXN-10768,2025-07-18,Michael Wilson,michaelwilson@example.com,Clothing,Socks,6,56.83,340.98,East,Debit Card
+TXN-10769,2025-07-30,Jane Miller,janemiller@example.com,Electronics,Laptop,7,225.96,1581.72,East,Cash
+TXN-10770,2025-05-10,Sarah Jones,sarahjones@example.com,Home & Kitchen,Dinnerware Set,9,179.53,1615.77,South,Credit Card
+TXN-10771,2025-02-17,Sarah Johnson,sarahjohnson@example.com,Sports & Outdoors,Water Bottle,4,73.6,294.4,East,Cash
+TXN-10772,2025-02-15,Robert Johnson,robertjohnson@example.com,Books,Biography,2,198.39,396.78,East,Credit Card
+TXN-10773,2025-10-03,Jessica Miller,jessicamiller@example.com,Home & Kitchen,Coffee Maker,5,484.62,2423.1,West,PayPal
+TXN-10774,2025-11-02,Robert Smith,robertsmith@example.com,Sports & Outdoors,Dumbbells,9,160.43,1443.87,South,Credit Card
+TXN-10775,2025-10-31,Emily Williams,emilywilliams@example.com,Electronics,Smartwatch,7,125.18,876.26,West,Credit Card
+TXN-10776,2025-05-19,Robert Brown,robertbrown@example.com,Electronics,Laptop,3,78.2,234.6,North,Debit Card
+TXN-10777,2025-04-16,Karen Miller,karenmiller@example.com,Home & Kitchen,Coffee Maker,4,156.28,625.12,South,Debit Card
+TXN-10778,2025-06-30,David Williams,davidwilliams@example.com,Books,Biography,9,366.09,3294.81,South,Cash
+TXN-10779,2026-01-10,Jane Rodriguez,janerodriguez@example.com,Home & Kitchen,Toaster,6,94.58,567.48,North,Debit Card
+TXN-10780,2025-06-14,Sarah Johnson,sarahjohnson@example.com,Home & Kitchen,Air Fryer,6,35.2,211.2,East,Debit Card
+TXN-10781,2026-02-14,Sarah Jones,sarahjones@example.com,Books,Cookbook,1,355.68,355.68,West,PayPal
+TXN-10782,2026-02-27,Robert Brown,robertbrown@example.com,Electronics,Laptop,2,101.87,203.74,East,Debit Card
+TXN-10783,2025-07-08,James Davis,jamesdavis@example.com,Home & Kitchen,Smartphone,6,164.79,988.74,West,Credit Card
+TXN-10784,2025-07-14,Jessica Brown,jessicabrown@example.com,Home & Kitchen,Blender,6,376.17,2257.02,South,Credit Card
+TXN-10785,2025-01-28,Anonymous Customer,anonymouscustomer@example.com,Clothing,Socks,9,291.21,2620.89,South,Debit Card
+TXN-10786,2025-07-23,Karen Jones,karenjones@example.com,Books,Biography,6,91.62,549.72,East,Cash
+TXN-10787,2025-08-13,Karen Garcia,karengarcia@example.com,Books,Fiction Novel,7,68.85,481.95,West,PayPal
+TXN-10788,2026-01-17,Karen Miller,karenmiller@example.com,Electronics,Wireless Headphones,8,129.79,1038.32,East,Credit Card
+TXN-10790,2025-01-12,Jessica Brown,jessicabrown@example.com,Electronics,Bluetooth Speaker,9,300.27,2702.43,West,Debit Card
+TXN-10791,2026-03-28,James Johnson,jamesjohnson@example.com,Sports & Outdoors,Water Bottle,1,198.9,198.9,West,Debit Card
+TXN-10792,2025-01-06,Jane Wilson,janewilson@example.com,Home & Kitchen,Toaster,7,102.97,720.79,West,Credit Card
+TXN-10793,2025-06-28,James Davis,jamesdavis@example.com,Clothing,Jeans,2,127.94,255.88,South,Debit Card
+TXN-10794,2025-09-15,Sarah Garcia,sarahgarcia@example.com,Clothing,Socks,7,317.06,2219.42,South,PayPal
+TXN-10795,2025-09-15,Michael Rodriguez,michaelrodriguez@example.com,Sports & Outdoors,Camping Tent,6,415.23,2491.38,South,PayPal
+TXN-10797,2025-09-01,Emily Johnson,emilyjohnson@example.com,Home & Kitchen,Dinnerware Set,9,86.92,782.28,North,Cash
+TXN-10798,2026-01-05,Robert Davis,robertdavis@example.com,Clothing,Jacket,7,378.36,2648.52,East,Credit Card
+TXN-10799,2025-09-15,James Wilson,jameswilson@example.com,Home & Kitchen,Air Fryer,7,262.71,1838.97,East,Cash
+TXN-10800,2026-04-15,Jane Garcia,janegarcia@example.com,Books,Biography,2,195.72,391.44,South,PayPal
+TXN-10801,2025-09-15,David Williams,davidwilliams@example.com,Home & Kitchen,Dinnerware Set,4,303.52,1214.08,North,PayPal
+TXN-10802,2025-07-26,Emily Johnson,emilyjohnson@example.com,Home & Kitchen,Toaster,8,353.12,2824.96,North,Debit Card
+TXN-10803,2025-05-09,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Dinnerware Set,10,491.4,4914.0,South,Credit Card
+TXN-10804,2025-06-02,Michael Brown,michaelbrown@example.com,Electronics,Smartphone,10,242.61,2426.1,East,PayPal
+TXN-10805,2026-04-15,John Miller,johnmiller@example.com,Home & Kitchen,Blender,8,460.02,3680.16,North,PayPal
+TXN-10806,2025-08-24,Emily Garcia,emilygarcia@example.com,Books,Cookbook,8,270.63,2165.04,North,Credit Card
+TXN-10807,2025-10-17,Anonymous Customer,anonymouscustomer@example.com,Books,Biography,7,317.77,2224.39,North,Cash
+TXN-10808,2025-10-04,Jessica Davis,jessicadavis@example.com,Sports & Outdoors,Yoga Mat,2,428.79,857.58,South,Debit Card
+TXN-10809,2025-06-06,Sarah Wilson,sarahwilson@example.com,Sports & Outdoors,Dumbbells,6,376.6,2259.6,South,Credit Card
+TXN-10810,2025-09-15,Jessica Johnson,jessicajohnson@example.com,Sports & Outdoors,Water Bottle,2,38.34,76.68,South,PayPal
+TXN-10811,2025-07-26,David Jones,davidjones@example.com,Electronics,Wireless Headphones,3,272.09,816.27,South,Credit Card
+TXN-10812,2025-12-18,Sarah Jones,sarahjones@example.com,Home & Kitchen,Blender,6,289.63,1737.78,West,Debit Card
+TXN-10813,2026-03-09,John Miller,johnmiller@example.com,Clothing,Sneakers,5,174.64,873.2,North,Credit Card
+TXN-10814,2025-06-20,Michael Miller,michaelmiller@example.com,Books,Science Textbook,6,224.06,1344.36,North,Debit Card
+TXN-10815,2025-10-29,Michael Smith,michaelsmith@example.com,Home & Kitchen,Dinnerware Set,4,476.91,1907.64,North,Cash
+TXN-10816,2026-02-04,James Johnson,jamesjohnson@example.com,Home & Kitchen,Coffee Maker,9,81.22,730.98,South,PayPal
+TXN-10817,2025-01-26,David Miller,davidmiller@example.com,Home & Kitchen,Bluetooth Speaker,5,231.24,1156.2,West,Cash
+TXN-10818,2025-01-21,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Running Shoes,5,326.03,1630.15,East,Cash
+TXN-10819,2026-04-13,James Davis,jamesdavis@example.com,Books,Science Textbook,6,273.17,1639.02,East,Debit Card
+TXN-10820,2025-10-03,Jessica Miller,jessicamiller@example.com,Sports & Outdoors,Dumbbells,7,183.5,1284.5,North,Cash
+TXN-10821,2025-03-12,Jane Davis,janedavis@example.com,Books,Biography,1,281.04,281.04,North,Debit Card
+TXN-10822,2026-03-14,Michael Smith,michaelsmith@example.com,Electronics,Laptop,1,333.25,333.25,East,Debit Card
+TXN-10824,2026-05-03,Emily Jones,emilyjones@example.com,Electronics,Wireless Headphones,10,374.15,3741.5,West,Debit Card
+TXN-10825,2025-08-16,Karen Johnson,karenjohnson@example.com,Sports & Outdoors,Water Bottle,2,112.21,224.42,West,Debit Card
+TXN-10826,2025-01-06,Anonymous Customer,anonymouscustomer@example.com,Books,Self-Help Book,7,66.76,467.32,East,Debit Card
+TXN-10827,2025-11-03,Robert Jones,robertjones@example.com,Sports & Outdoors,Dumbbells,10,278.93,2789.3,East,PayPal
+TXN-10828,2026-01-23,Michael Jones,michaeljones@example.com,Sports & Outdoors,Dumbbells,3,271.52,814.56,South,Cash
+TXN-10829,2025-09-04,David Smith,davidsmith@example.com,Sports & Outdoors,Camping Tent,10,368.57,3685.7,North,Credit Card
+TXN-10830,2025-05-21,James Wilson,jameswilson@example.com,Books,Fiction Novel,1,267.73,267.73,North,Credit Card
+TXN-10831,2025-12-05,John Jones,johnjones@example.com,Books,Fiction Novel,7,384.01,2688.07,West,Credit Card
+TXN-10832,2025-01-15,Michael Garcia,michaelgarcia@example.com,Electronics,Smartwatch,1,250.25,250.25,West,Credit Card
+TXN-10833,2025-03-04,Sarah Wilson,sarahwilson@example.com,Electronics,Bluetooth Speaker,8,250.25,2002.0,West,Cash
+TXN-10834,2025-01-16,Robert Smith,robertsmith@example.com,Clothing,Socks,5,189.12,945.6,East,PayPal
+TXN-10835,2025-08-09,Karen Davis,karendavis@example.com,Sports & Outdoors,Camping Tent,5,452.97,2264.85,West,Credit Card
+TXN-10836,2025-07-28,Emily Jones,emilyjones@example.com,Clothing,T-Shirt,2,407.49,814.98,West,Debit Card
+TXN-10837,2025-08-03,Jane Johnson,janejohnson@example.com,Books,Self-Help Book,1,445.45,445.45,East,Cash
+TXN-10838,2026-02-02,Karen Johnson,karenjohnson@example.com,Clothing,Jacket,1,304.94,304.94,South,Credit Card
+TXN-10839,2025-04-14,Michael Garcia,michaelgarcia@example.com,Electronics,Smartwatch,3,387.66,1162.98,North,Cash
+TXN-10840,2025-07-07,Jessica Miller,jessicamiller@example.com,Books,Cookbook,5,418.47,2092.35,East,PayPal
+TXN-10841,2025-09-09,John Garcia,johngarcia@example.com,Electronics,Wireless Headphones,1,111.28,111.28,South,Cash
+TXN-10842,2025-02-27,James Brown,jamesbrown@example.com,Sports & Outdoors,Dumbbells,6,98.34,590.04,South,Credit Card
+TXN-10843,2026-04-16,Karen Davis,karendavis@example.com,Home & Kitchen,Air Fryer,6,334.25,2005.5,East,Debit Card
+TXN-10844,2025-09-24,James Smith,jamessmith@example.com,Electronics,Bluetooth Speaker,9,371.58,3344.22,East,Credit Card
+TXN-10845,2026-04-04,Karen Brown,karenbrown@example.com,Clothing,Jacket,1,349.9,349.9,West,Debit Card
+TXN-10846,2025-08-09,James Smith,jamessmith@example.com,Electronics,Smartphone,7,29.6,207.2,East,Debit Card
+TXN-10847,2025-04-01,Robert Garcia,robertgarcia@example.com,Books,Self-Help Book,8,231.36,1850.88,West,Cash
+TXN-10848,2025-04-12,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Water Bottle,8,77.81,622.48,West,Cash
+TXN-10849,2025-03-20,Robert Rodriguez,robertrodriguez@example.com,Books,Science Textbook,10,113.78,1137.8,North,Credit Card
+TXN-10850,2025-07-03,John Garcia,johngarcia@example.com,Home & Kitchen,Blender,8,343.04,2744.32,West,Credit Card
+TXN-10851,2025-04-03,David Johnson,davidjohnson@example.com,Books,Cookbook,7,283.52,1984.64,North,PayPal
+TXN-10852,2025-04-10,Michael Johnson,michaeljohnson@example.com,Books,Cookbook,2,426.17,852.34,East,Credit Card
+TXN-10853,2025-11-01,David Rodriguez,davidrodriguez@example.com,Electronics,Smartphone,5,56.43,282.15,South,PayPal
+TXN-10854,2025-06-02,James Davis,jamesdavis@example.com,Clothing,Sneakers,4,111.52,446.08,East,Credit Card
+TXN-10855,2025-05-17,James Davis,jamesdavis@example.com,Home & Kitchen,Toaster,10,10.34,103.4,South,PayPal
+TXN-10856,2025-02-12,James Brown,jamesbrown@example.com,Electronics,Smartphone,4,415.88,1663.52,North,Debit Card
+TXN-10857,2025-02-18,Emily Smith,emilysmith@example.com,Home & Kitchen,Dinnerware Set,10,441.08,4410.8,North,Credit Card
+TXN-10858,2026-03-10,James Garcia,jamesgarcia@example.com,Home & Kitchen,Dinnerware Set,5,290.42,1452.1,West,Cash
+TXN-10859,2025-07-10,John Williams,johnwilliams@example.com,Books,Biography,4,148.45,593.8,North,PayPal
+TXN-10860,2025-01-16,James Jones,jamesjones@example.com,Electronics,Smartwatch,9,429.72,3867.48,East,Credit Card
+TXN-10861,2025-09-02,Karen Jones,karenjones@example.com,Electronics,Smartphone,3,254.72,764.16,West,PayPal
+TXN-10862,2025-01-11,Michael Miller,michaelmiller@example.com,Home & Kitchen,Blender,1,331.36,331.36,North,Debit Card
+TXN-10863,2025-08-20,Anonymous Customer,anonymouscustomer@example.com,Sports & Outdoors,Camping Tent,5,62.25,311.25,South,Cash
+TXN-10864,2025-10-19,Michael Johnson,michaeljohnson@example.com,Sports & Outdoors,Running Shoes,8,234.98,1879.84,East,PayPal
+TXN-10865,2025-01-07,Jessica Miller,jessicamiller@example.com,Books,Biography,2,476.93,953.86,South,Debit Card
+TXN-10866,2025-05-23,Karen Wilson,karenwilson@example.com,Home & Kitchen,Toaster,3,487.0,1461.0,West,Debit Card
+TXN-10867,2026-01-02,Robert Jones,robertjones@example.com,Clothing,Jacket,10,486.71,4867.1,North,PayPal
+TXN-10868,2025-11-13,James Wilson,jameswilson@example.com,Electronics,Wireless Headphones,5,61.07,305.35,South,PayPal
+TXN-10869,2025-12-10,Robert Davis,robertdavis@example.com,Home & Kitchen,Blender,2,54.41,108.82,North,Credit Card
+TXN-10870,2025-12-21,Anonymous Customer,anonymouscustomer@example.com,Clothing,T-Shirt,7,474.68,3322.76,East,Credit Card
+TXN-10871,2026-03-17,Jane Johnson,janejohnson@example.com,Clothing,Jacket,8,426.57,3412.56,North,Cash
+TXN-10872,2025-07-22,Sarah Brown,sarahbrown@example.com,Electronics,Bluetooth Speaker,7,114.57,801.99,North,Credit Card
+TXN-10873,2026-02-09,Emily Wilson,emilywilson@example.com,Home & Kitchen,Blender,7,393.99,2757.93,North,Cash
+TXN-10874,2026-01-21,David Miller,davidmiller@example.com,Clothing,Jeans,10,138.3,1383.0,West,Credit Card
+TXN-10875,2026-04-08,Emily Wilson,emilywilson@example.com,Sports & Outdoors,Camping Tent,3,10.0,30.0,North,Credit Card
+TXN-10876,2026-03-30,Karen Jones,karenjones@example.com,Home & Kitchen,Dinnerware Set,9,126.43,1137.87,South,Credit Card
+TXN-10877,2025-02-24,Michael Brown,michaelbrown@example.com,Books,Self-Help Book,2,166.24,332.48,South,Cash
+TXN-10878,2025-01-28,Jessica Rodriguez,jessicarodriguez@example.com,Electronics,Smartphone,10,48.11,481.1,South,Credit Card
+TXN-10879,2025-08-11,Robert Brown,robertbrown@example.com,Home & Kitchen,Blender,8,270.62,2164.96,West,Cash
+TXN-10880,2026-01-08,Robert Williams,robertwilliams@example.com,Clothing,Sneakers,2,227.13,454.26,South,Debit Card
+TXN-10882,2025-09-21,Emily Miller,emilymiller@example.com,Home & Kitchen,Coffee Maker,1,144.38,144.38,North,Credit Card
+TXN-10883,2025-03-06,Karen Jones,karenjones@example.com,Clothing,Sneakers,6,270.92,1625.52,West,Cash
+TXN-10884,2025-09-27,Emily Miller,emilymiller@example.com,Electronics,Smartphone,10,287.43,2874.3,West,Debit Card
+TXN-10885,2025-12-02,Sarah Smith,sarahsmith@example.com,Books,Self-Help Book,7,203.09,1421.63,South,PayPal
+TXN-10886,2026-03-05,Sarah Jones,sarahjones@example.com,Electronics,Smartwatch,5,431.61,2158.05,West,Debit Card
+TXN-10887,2026-03-25,David Garcia,davidgarcia@example.com,Sports & Outdoors,Water Bottle,6,55.92,335.52,West,Cash
+TXN-10888,2025-02-18,John Brown,johnbrown@example.com,Home & Kitchen,Dinnerware Set,6,158.35,950.1,West,PayPal
+TXN-10889,2025-02-22,Michael Davis,michaeldavis@example.com,Electronics,Smartphone,6,88.92,533.52,North,Cash
+TXN-10890,2025-09-29,David Brown,davidbrown@example.com,Clothing,Jacket,5,258.95,1294.75,South,Debit Card
+TXN-10891,2025-10-11,Emily Davis,emilydavis@example.com,Clothing,Socks,7,405.75,2840.25,East,PayPal
+TXN-10892,2025-09-15,Anonymous Customer,anonymouscustomer@example.com,Electronics,Wireless Headphones,3,110.95,332.85,South,PayPal
+TXN-10893,2025-01-25,Michael Smith,michaelsmith@example.com,Books,Cookbook,2,212.43,424.86,East,Cash
+TXN-10894,2026-02-10,Sarah Garcia,sarahgarcia@example.com,Electronics,Wireless Headphones,3,260.48,781.44,South,Cash
+TXN-10895,2025-06-19,John Davis,johndavis@example.com,Sports & Outdoors,Water Bottle,3,195.07,585.21,South,Credit Card
+TXN-10896,2026-01-07,James Smith,jamessmith@example.com,Electronics,Bluetooth Speaker,7,184.47,1291.29,South,Cash
+TXN-10897,2025-07-09,Karen Jones,karenjones@example.com,Home & Kitchen,Dinnerware Set,1,83.4,83.4,East,Debit Card
+TXN-10898,2025-10-25,Sarah Davis,sarahdavis@example.com,Electronics,Laptop,9,250.25,2252.25,West,PayPal
+TXN-10899,2025-07-20,David Davis,daviddavis@example.com,Sports & Outdoors,Water Bottle,3,168.75,506.25,South,Debit Card
+TXN-10900,2025-06-28,Jane Garcia,janegarcia@example.com,Books,Self-Help Book,9,199.34,1794.06,South,Cash
+TXN-10901,2026-02-12,Jane Davis,janedavis@example.com,Books,Biography,5,312.82,1564.1,North,Cash
+TXN-10902,2025-08-11,Sarah Garcia,sarahgarcia@example.com,Clothing,T-Shirt,1,243.76,243.76,East,Credit Card
+TXN-10903,2026-04-27,Jane Garcia,janegarcia@example.com,Clothing,Socks,3,142.71,428.13,East,PayPal
+TXN-10904,2025-11-27,David Williams,davidwilliams@example.com,Home & Kitchen,Toaster,3,44.1,132.3,West,Cash
+TXN-10905,2026-04-13,Michael Rodriguez,michaelrodriguez@example.com,Books,Self-Help Book,4,50.39,201.56,East,Cash
+TXN-10906,2025-07-28,John Smith,johnsmith@example.com,Clothing,Jacket,4,96.44,385.76,North,Cash
+TXN-10907,2025-02-07,Jessica Rodriguez,jessicarodriguez@example.com,Books,Biography,1,270.63,270.63,West,PayPal
+TXN-10908,2025-02-04,Jane Williams,janewilliams@example.com,Sports & Outdoors,Yoga Mat,5,168.34,841.7,North,Credit Card
+TXN-10909,2025-12-08,James Rodriguez,jamesrodriguez@example.com,Books,Cookbook,5,194.03,970.15,South,Cash
+TXN-10910,2025-06-17,John Miller,johnmiller@example.com,Sports & Outdoors,Yoga Mat,2,245.56,491.12,South,Debit Card
+TXN-10911,2026-01-08,David Jones,davidjones@example.com,Home & Kitchen,Coffee Maker,9,277.24,2495.16,North,Cash
+TXN-10912,2025-02-19,Jessica Garcia,jessicagarcia@example.com,Sports & Outdoors,Running Shoes,7,303.92,2127.44,South,Debit Card
+TXN-10913,2025-01-18,Karen Garcia,karengarcia@example.com,Clothing,T-Shirt,10,458.92,4589.2,East,Credit Card
+TXN-10914,2026-03-17,James Garcia,jamesgarcia@example.com,Sports & Outdoors,Water Bottle,4,372.52,1490.08,East,Cash
+TXN-10915,2025-10-24,John Jones,johnjones@example.com,Books,Biography,5,291.79,1458.95,East,Credit Card
+TXN-10916,2026-04-11,James Brown,jamesbrown@example.com,Electronics,Smartphone,5,292.93,1464.65,East,Debit Card
+TXN-10917,2025-11-13,Emily Wilson,emilywilson@example.com,Home & Kitchen,Cookbook,7,216.84,1517.88,North,PayPal
+TXN-10918,2025-12-11,Robert Johnson,robertjohnson@example.com,Books,Self-Help Book,8,407.6,3260.8,West,Credit Card
+TXN-10919,2025-06-04,Jessica Brown,jessicabrown@example.com,Books,Cookbook,4,329.8,1319.2,East,Cash
+TXN-10920,2025-05-21,Jessica Garcia,jessicagarcia@example.com,Sports & Outdoors,Camping Tent,10,278.93,2789.3,North,Debit Card
+TXN-10921,2026-05-07,David Williams,davidwilliams@example.com,Sports & Outdoors,Camping Tent,6,438.13,2628.78,North,Debit Card
+TXN-10922,2025-05-08,Robert Johnson,robertjohnson@example.com,Clothing,Sneakers,3,216.24,648.72,East,Debit Card
+TXN-10924,2026-03-26,Sarah Wilson,sarahwilson@example.com,Sports & Outdoors,Camping Tent,5,485.32,2426.6,South,Cash
+TXN-10925,2025-06-18,David Rodriguez,davidrodriguez@example.com,Sports & Outdoors,Water Bottle,9,131.16,1180.44,East,Cash
+TXN-10926,2026-04-01,David Rodriguez,davidrodriguez@example.com,Books,Self-Help Book,4,328.97,1315.88,East,PayPal
+TXN-10927,2025-03-09,Jessica Smith,jessicasmith@example.com,Clothing,Jeans,9,33.35,300.15,West,Debit Card
+TXN-10928,2025-03-20,Jessica Johnson,jessicajohnson@example.com,Clothing,T-Shirt,5,166.35,831.75,West,Debit Card
+TXN-10929,2025-04-20,Jessica Brown,jessicabrown@example.com,Home & Kitchen,Dinnerware Set,7,345.08,2415.56,West,Credit Card
+TXN-10930,2025-08-16,Emily Wilson,emilywilson@example.com,Clothing,Jacket,7,14.18,99.26,North,PayPal
+TXN-10931,2025-12-03,John Williams,johnwilliams@example.com,Clothing,Jacket,9,468.23,4214.07,West,Debit Card
+TXN-10932,2025-08-11,Karen Smith,karensmith@example.com,Books,Cookbook,2,455.29,910.58,South,PayPal
+TXN-10933,2025-07-18,Michael Johnson,michaeljohnson@example.com,Sports & Outdoors,Water Bottle,7,330.15,2311.05,West,PayPal
+TXN-10934,2025-05-25,Sarah Smith,sarahsmith@example.com,Sports & Outdoors,Water Bottle,7,36.34,254.38,East,PayPal
+TXN-10935,2026-03-18,David Jones,davidjones@example.com,Clothing,T-Shirt,9,373.75,3363.75,West,Cash
+TXN-10936,2025-07-22,Michael Miller,michaelmiller@example.com,Clothing,Socks,2,271.98,543.96,East,Credit Card
+TXN-10937,2025-01-29,John Miller,johnmiller@example.com,Electronics,Wireless Headphones,1,396.27,396.27,South,Cash
+TXN-10939,2025-01-04,John Brown,johnbrown@example.com,Home & Kitchen,Dinnerware Set,6,145.65,873.9,West,PayPal
+TXN-10940,2026-04-05,Karen Wilson,karenwilson@example.com,Electronics,Wireless Headphones,9,251.18,2260.62,South,Credit Card
+TXN-10941,2025-02-08,John Williams,johnwilliams@example.com,Electronics,Wireless Headphones,9,25.55,229.95,South,PayPal
+TXN-10942,2025-07-19,David Brown,davidbrown@example.com,Books,Self-Help Book,3,34.16,102.48,West,PayPal
+TXN-10943,2025-10-11,Emily Williams,emilywilliams@example.com,Sports & Outdoors,Yoga Mat,5,66.94,334.7,South,Credit Card
+TXN-10944,2025-10-15,James Brown,jamesbrown@example.com,Home & Kitchen,Dinnerware Set,9,400.51,3604.59,West,PayPal
+TXN-10945,2025-06-25,Michael Williams,michaelwilliams@example.com,Sports & Outdoors,Running Shoes,1,84.96,84.96,East,Credit Card
+TXN-10946,2025-12-09,Robert Wilson,robertwilson@example.com,Clothing,Socks,9,433.74,3903.66,South,Credit Card
+TXN-10947,2025-08-13,Robert Garcia,robertgarcia@example.com,Electronics,Bluetooth Speaker,2,461.7,923.4,North,Credit Card
+TXN-10948,2025-11-14,Robert Davis,robertdavis@example.com,Clothing,Socks,8,34.05,272.4,East,Cash
+TXN-10949,2025-05-14,Emily Garcia,emilygarcia@example.com,Clothing,Socks,10,430.37,4303.7,West,PayPal
+TXN-10950,2025-11-20,Sarah Rodriguez,sarahrodriguez@example.com,Home & Kitchen,Blender,10,137.39,1373.9,North,Cash
+TXN-10951,2025-05-17,James Davis,jamesdavis@example.com,Books,Biography,8,183.12,1464.96,South,PayPal
+TXN-10952,2026-02-04,Karen Davis,karendavis@example.com,Books,Cookbook,6,31.57,189.42,East,Cash
+TXN-10953,2026-01-08,Emily Brown,emilybrown@example.com,Electronics,Wireless Headphones,8,133.01,1064.08,West,Cash
+TXN-10954,2025-02-19,Michael Garcia,michaelgarcia@example.com,Home & Kitchen,Air Fryer,1,457.33,457.33,West,Cash
+TXN-10955,2026-02-06,Robert Wilson,robertwilson@example.com,Books,Biography,10,360.87,3608.7,North,PayPal
+TXN-10956,2025-01-24,Emily Jones,emilyjones@example.com,Home & Kitchen,Blender,8,334.28,2674.24,South,Debit Card
+TXN-10957,2025-04-22,Sarah Miller,sarahmiller@example.com,Electronics,Smartphone,10,462.21,4622.1,North,PayPal
+TXN-10958,2026-05-16,James Johnson,jamesjohnson@example.com,Home & Kitchen,Toaster,1,450.36,450.36,East,Cash
+TXN-10959,2025-12-07,John Rodriguez,johnrodriguez@example.com,Electronics,Laptop,10,392.74,3927.4,West,PayPal
+TXN-10960,2025-03-07,Jane Davis,janedavis@example.com,Books,Self-Help Book,4,409.13,1636.52,East,Cash
+TXN-10961,2026-01-05,Sarah Smith,sarahsmith@example.com,Books,Self-Help Book,3,377.62,1132.86,South,Cash
+TXN-10962,2025-03-28,Anonymous Customer,anonymouscustomer@example.com,Books,Biography,2,457.86,915.72,North,Cash
+TXN-10963,2025-06-07,Sarah Brown,sarahbrown@example.com,Clothing,Jeans,4,287.86,1151.44,North,Credit Card
+TXN-10964,2025-11-16,Karen Wilson,karenwilson@example.com,Electronics,Wireless Headphones,9,169.66,1526.94,North,Cash
+TXN-10965,2025-05-02,Michael Rodriguez,michaelrodriguez@example.com,Home & Kitchen,Toaster,6,111.32,667.92,East,PayPal
+TXN-10966,2025-11-13,John Wilson,johnwilson@example.com,Books,Fiction Novel,4,74.44,297.76,North,Credit Card
+TXN-10967,2026-04-12,Karen Garcia,karengarcia@example.com,Electronics,Laptop,9,110.65,995.85,East,Debit Card
+TXN-10968,2025-12-08,Anonymous Customer,anonymouscustomer@example.com,Books,Fiction Novel,5,348.25,1741.25,East,Credit Card
+TXN-10969,2026-05-05,David Smith,davidsmith@example.com,Home & Kitchen,Blender,10,40.98,409.8,South,Debit Card
+TXN-10970,2025-03-23,Karen Brown,karenbrown@example.com,Sports & Outdoors,Yoga Mat,9,230.61,2075.49,West,Debit Card
+TXN-10971,2025-02-20,David Williams,davidwilliams@example.com,Electronics,Laptop,2,461.71,923.42,North,Credit Card
+TXN-10972,2025-12-28,David Wilson,davidwilson@example.com,Clothing,Sneakers,7,400.18,2801.26,West,Debit Card
+TXN-10973,2026-02-23,James Rodriguez,jamesrodriguez@example.com,Books,Biography,9,119.59,1076.31,East,Cash
+TXN-10974,2025-09-15,Jessica Davis,jessicadavis@example.com,Home & Kitchen,Air Fryer,10,94.31,943.1,West,Debit Card
+TXN-10975,2025-11-11,Karen Garcia,karengarcia@example.com,Clothing,Jacket,1,394.33,394.33,North,Credit Card
+TXN-10976,2025-11-21,Jane Davis,janedavis@example.com,Clothing,Sneakers,3,237.72,713.16,South,Cash
+TXN-10977,2025-06-03,Karen Garcia,karengarcia@example.com,Electronics,Smartwatch,10,458.24,4582.4,East,Cash
+TXN-10978,2025-08-09,Jane Rodriguez,janerodriguez@example.com,Home & Kitchen,Toaster,6,448.57,2691.42,East,Cash
+TXN-10979,2026-01-13,Jane Garcia,janegarcia@example.com,Sports & Outdoors,Camping Tent,2,259.42,518.84,West,Credit Card
+TXN-10980,2025-08-09,Karen Wilson,karenwilson@example.com,Sports & Outdoors,Water Bottle,10,465.75,4657.5,North,Debit Card
+TXN-10981,2026-01-11,David Garcia,davidgarcia@example.com,Home & Kitchen,Dumbbells,7,385.51,2698.57,East,PayPal
+TXN-10982,2025-01-12,Karen Miller,karenmiller@example.com,Electronics,Smartphone,1,251.51,251.51,East,Debit Card
+TXN-10983,2025-06-09,Robert Johnson,robertjohnson@example.com,Home & Kitchen,Dinnerware Set,3,280.91,842.73,West,Credit Card
+TXN-10984,2025-04-15,Michael Williams,michaelwilliams@example.com,Books,Biography,9,184.21,1657.89,North,Debit Card
+TXN-10985,2026-01-14,James Davis,jamesdavis@example.com,Electronics,Bluetooth Speaker,7,344.55,2411.85,East,Cash
+TXN-10986,2025-05-16,Jane Rodriguez,janerodriguez@example.com,Clothing,Sneakers,8,211.14,1689.12,North,Credit Card
+TXN-10987,2026-02-18,Anonymous Customer,anonymouscustomer@example.com,Home & Kitchen,Coffee Maker,1,218.25,218.25,South,Credit Card
+TXN-10988,2025-08-13,Sarah Jones,sarahjones@example.com,Electronics,Smartphone,8,22.3,178.4,North,Cash
+TXN-10989,2025-10-03,John Brown,johnbrown@example.com,Clothing,Jacket,10,154.31,1543.1,South,PayPal
+TXN-10990,2025-06-03,Emily Smith,emilysmith@example.com,Home & Kitchen,Blender,3,490.85,1472.55,East,Credit Card
+TXN-10991,2026-05-09,Robert Rodriguez,robertrodriguez@example.com,Home & Kitchen,Coffee Maker,3,412.3,1236.9,South,Cash
+TXN-10992,2025-08-30,James Miller,jamesmiller@example.com,Books,Biography,5,44.95,224.75,East,Credit Card
+TXN-10993,2026-03-06,Robert Wilson,robertwilson@example.com,Electronics,Smartphone,4,42.29,169.16,West,Credit Card
+TXN-10994,2026-05-15,Karen Johnson,karenjohnson@example.com,Home & Kitchen,Wireless Headphones,9,352.87,3175.83,North,Cash
+TXN-10995,2026-03-30,Michael Garcia,michaelgarcia@example.com,Electronics,Smartphone,6,206.64,1239.84,East,Cash
+TXN-10997,2025-03-07,Robert Brown,robertbrown@example.com,Clothing,Jacket,2,270.92,541.84,North,Cash
+TXN-10998,2025-05-03,David Davis,daviddavis@example.com,Clothing,Sneakers,7,405.84,2840.88,North,PayPal
+TXN-10999,2025-05-19,Emily Smith,emilysmith@example.com,Electronics,Laptop,1,418.04,418.04,South,PayPal
+TXN-11000,2025-11-20,Michael Williams,michaelwilliams@example.com,Home & Kitchen,Toaster,4,482.0,1928.0,West,Credit Card

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-950 text-slate-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Cleaning & Automation Dashboard</title>
+    
+    <!-- Google Fonts & Tailwind CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#030712',
+                            900: '#0b0f19',
+                            800: '#1e293b',
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050811;
+            background-image: 
+                radial-gradient(at 10% 20%, rgba(139, 92, 246, 0.08) 0px, transparent 50%),
+                radial-gradient(at 90% 80%, rgba(59, 130, 246, 0.08) 0px, transparent 50%);
+        }
+        .glass-card {
+            background: rgba(17, 24, 39, 0.45);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        .glass-header {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-12">
+
+    <!-- Top Navigation Header -->
+    <header class="glass-header sticky top-0 z-50 py-4 px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center space-x-3">
+            <div class="bg-gradient-to-tr from-violet-600 to-blue-500 w-10 h-10 rounded-xl flex items-center justify-center shadow-lg shadow-violet-500/20">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2z"></path>
+                </svg>
+            </div>
+            <div>
+                <div class="flex items-center space-x-2">
+                    <h1 class="text-lg font-bold bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">Antigravity CleanFlow</h1>
+                    <span class="text-[10px] px-2 py-0.5 bg-violet-500/10 border border-violet-500/30 text-violet-400 rounded-full font-semibold">
+                        Dashboard
+                    </span>
+                </div>
+                <p class="text-xs text-slate-500">Automated Data Preprocessing & Analytics</p>
+            </div>
+        </div>
+        
+        <!-- Action Buttons for Data Downloads -->
+        <div class="flex items-center space-x-3">
+            <button onclick="downloadCleanedCsv()" class="px-4 py-2 bg-slate-900 border border-slate-700 hover:border-slate-500 text-slate-200 text-xs font-bold rounded-lg transition flex items-center space-x-1.5 shadow-md">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                <span>Download Cleaned CSV</span>
+            </button>
+            <button onclick="downloadExcelReport()" class="px-4 py-2 bg-gradient-to-r from-violet-600 to-blue-500 hover:from-violet-500 hover:to-blue-400 text-white text-xs font-bold rounded-lg transition flex items-center space-x-1.5 shadow-md shadow-violet-600/15">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                <span>Download Excel Report</span>
+            </button>
+            <a href="/" class="px-3 py-2 bg-slate-900 border border-slate-800 text-slate-400 hover:text-white rounded-lg transition text-xs" title="Back to Upload">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 space-y-8">
+        
+        <!-- Welcome Section & Data Quality Overview -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Summary Description -->
+            <div class="lg:col-span-2 flex flex-col justify-between p-8 rounded-2xl glass-card relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-r from-violet-600/10 to-blue-600/5 pointer-events-none"></div>
+                <div class="relative z-10 space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Data Preprocessing & Reporting Automated</h2>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-xl">
+                        Cleaned raw transaction records. Standardized inconsistent date representations, removed duplicate items, imputed category-wise unit price and units sold, and normalized regional categorization.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <span class="text-xs bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">
+                            Raw Records: <strong class="text-white" id="raw-rows-val">-</strong>
+                        </span>
+                        <span class="text-xs bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">
+                            Cleaned Records: <strong class="text-white" id="cleaned-rows-val">-</strong>
+                        </span>
+                        <span class="text-xs bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-lg text-emerald-400">
+                            No Anomalies Remaining
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Health Score Card -->
+            <div class="p-6 rounded-2xl glass-card flex flex-col justify-between items-center text-center relative">
+                <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider">Data Quality Index</h3>
+                
+                <!-- Circular progress ring -->
+                <div class="relative flex items-center justify-center my-4">
+                    <svg class="w-32 h-32 transform -rotate-90">
+                        <circle cx="64" cy="64" r="54" stroke="rgba(255, 255, 255, 0.05)" stroke-width="10" fill="transparent" />
+                        <circle cx="64" cy="64" r="54" stroke="url(#gradient)" stroke-dasharray="339.3" stroke-dashoffset="0" stroke-width="10" stroke-linecap="round" fill="transparent" class="transition-all duration-1000 ease-out" id="quality-ring" />
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#8B5CF6" />
+                                <stop offset="100%" stop-color="#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="absolute text-3xl font-extrabold text-white" id="dq-score-val">100%</div>
+                </div>
+                
+                <div>
+                    <span class="text-xs text-slate-500">Raw Quality Score: </span>
+                    <span class="text-xs text-amber-500 font-bold" id="initial-dq-score-val">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI Scorecard Row -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            <!-- KPI 1 -->
+            <div class="p-6 rounded-2xl glass-card relative overflow-hidden group hover:border-slate-700 transition duration-300">
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Total Sales Revenue</p>
+                <h4 class="text-2xl md:text-3xl font-extrabold mt-2 text-white" id="kpi-rev">$0.00</h4>
+                <div class="flex items-center mt-2 text-emerald-400 text-xs font-medium">
+                    <span>Cleaned & Computed</span>
+                </div>
+            </div>
+            <!-- KPI 2 -->
+            <div class="p-6 rounded-2xl glass-card relative overflow-hidden group hover:border-slate-700 transition duration-300">
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Total Transactions</p>
+                <h4 class="text-2xl md:text-3xl font-extrabold mt-2 text-white" id="kpi-orders">0</h4>
+                <div class="flex items-center mt-2 text-emerald-400 text-xs font-medium">
+                    <span>Valid Records</span>
+                </div>
+            </div>
+            <!-- KPI 3 -->
+            <div class="p-6 rounded-2xl glass-card relative overflow-hidden group hover:border-slate-700 transition duration-300">
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Units Sold</p>
+                <h4 class="text-2xl md:text-3xl font-extrabold mt-2 text-white" id="kpi-units">0</h4>
+                <div class="flex items-center mt-2 text-indigo-400 text-xs font-medium">
+                    <span id="kpi-avg-units">0.0 units/txn</span>
+                </div>
+            </div>
+            <!-- KPI 4 -->
+            <div class="p-6 rounded-2xl glass-card relative overflow-hidden group hover:border-slate-700 transition duration-300">
+                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Avg Order Value</p>
+                <h4 class="text-2xl md:text-3xl font-extrabold mt-2 text-white" id="kpi-aov">$0.00</h4>
+                <div class="flex items-center mt-2 text-indigo-400 text-xs font-medium">
+                    <span>Standard Basket Size</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts Dashboard Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Chart 1: Revenue Trend Over Time -->
+            <div class="p-6 rounded-2xl glass-card space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-base font-bold text-white tracking-tight">Sales Revenue Trend</h3>
+                    <span class="text-xs text-slate-500">Monthly breakdown</span>
+                </div>
+                <div class="h-80 w-full relative">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Chart 2: Category Distribution -->
+            <div class="p-6 rounded-2xl glass-card space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-base font-bold text-white tracking-tight">Revenue by Product Category</h3>
+                    <span class="text-xs text-slate-500">Performance rankings</span>
+                </div>
+                <div class="h-80 w-full relative">
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Chart 3: Regional Distribution -->
+            <div class="p-6 rounded-2xl glass-card space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-base font-bold text-white tracking-tight">Regional Distribution</h3>
+                    <span class="text-xs text-slate-500">Sales share</span>
+                </div>
+                <div class="h-80 w-full relative flex justify-center">
+                    <canvas id="regionChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Chart 4: Raw vs Cleaned Comparison / Quality Stats -->
+            <div class="p-6 rounded-2xl glass-card space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-base font-bold text-white tracking-tight">Issues Resolved Summary</h3>
+                    <span class="text-xs text-slate-500">Data quality issues fixed</span>
+                </div>
+                <div class="h-80 w-full relative">
+                    <canvas id="qualityChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cleaning Logs & Preview Tabs -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left: Logs (1 Column) -->
+            <div class="p-6 rounded-2xl glass-card flex flex-col h-[500px]">
+                <h3 class="text-base font-bold text-white tracking-tight mb-4 flex items-center">
+                    <svg class="w-5 h-5 text-violet-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    Audit & Operations Log
+                </h3>
+                <div class="flex-grow overflow-y-auto custom-scrollbar space-y-3 pr-2">
+                    
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Removed 40 exact duplicate rows.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Dropped 23 rows with missing 'Transaction ID'.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Resolved 9 duplicate 'Transaction ID' records.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Imputed 23 missing 'Product Category' fields with mode 'home & kitchen'.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Cleaned and imputed 25 missing/invalid 'Units Sold' entries using category-wise medians.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Cleaned and imputed 43 missing/invalid 'Unit Price' entries using category-wise medians.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Recalculated 'Total Revenue' based on ('Units Sold' * 'Unit Price') to ensure mathematical consistency.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Imputed 27 missing 'Region' fields with mode 'EAST'.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Imputed 38 missing 'Payment Method' fields with mode 'CASH'.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Cleaned and imputed 34 missing/invalid 'Order Date' entries with median date '2025-09-15'.</p>
+                    </div>
+                    <div class="p-3 bg-slate-900/60 border border-slate-800/80 rounded-xl text-xs flex items-start space-x-2">
+                        <span class="text-emerald-500 mt-0.5">✔</span>
+                        <p class="text-slate-300 font-medium leading-relaxed">Standardized customer email addresses and generated valid fallbacks for missing/invalid emails.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Table Preview (2 Columns) -->
+            <div class="lg:col-span-2 p-6 rounded-2xl glass-card flex flex-col h-[500px]">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-base font-bold text-white tracking-tight flex items-center">
+                        <svg class="w-5 h-5 text-blue-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        Cleaned Dataset Preview (First 20 Rows)
+                    </h3>
+                    <span class="text-xs text-slate-500">Sorted by Transaction ID</span>
+                </div>
+                <div class="flex-grow overflow-auto custom-scrollbar border border-slate-900 rounded-xl">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead>
+                            <tr class="bg-slate-900/90 text-slate-400 font-semibold border-b border-slate-800 sticky top-0 z-10">
+                                <th class="p-3">ID</th>
+                                <th class="p-3">Date</th>
+                                <th class="p-3">Customer</th>
+                                <th class="p-3">Email</th>
+                                <th class="p-3">Category</th>
+                                <th class="p-3">Product</th>
+                                <th class="p-3 text-right">Units</th>
+                                <th class="p-3 text-right">Price</th>
+                                <th class="p-3 text-right">Revenue</th>
+                                <th class="p-3">Region</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-900">
+                            
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10001</td>
+                                <td class="p-3 text-slate-400">2026-04-05</td>
+                                <td class="p-3 text-slate-200 font-semibold">John Wilson</td>
+                                <td class="p-3 text-slate-400">johnwilson@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Clothing</span></td>
+                                <td class="p-3 text-slate-300">Jacket</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">4</td>
+                                <td class="p-3 text-right text-slate-300">$124.10</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$496.40</td>
+                                <td class="p-3 text-slate-400">East</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10002</td>
+                                <td class="p-3 text-slate-400">2025-07-13</td>
+                                <td class="p-3 text-slate-200 font-semibold">Anonymous Customer</td>
+                                <td class="p-3 text-slate-400">anonymouscustomer@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Dumbbells</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">8</td>
+                                <td class="p-3 text-right text-slate-300">$157.88</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$1263.04</td>
+                                <td class="p-3 text-slate-400">West</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10003</td>
+                                <td class="p-3 text-slate-400">2026-03-08</td>
+                                <td class="p-3 text-slate-200 font-semibold">Michael Brown</td>
+                                <td class="p-3 text-slate-400">michaelbrown@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Clothing</span></td>
+                                <td class="p-3 text-slate-300">Jeans</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">6</td>
+                                <td class="p-3 text-right text-slate-300">$190.02</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$1140.12</td>
+                                <td class="p-3 text-slate-400">East</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10004</td>
+                                <td class="p-3 text-slate-400">2025-11-30</td>
+                                <td class="p-3 text-slate-200 font-semibold">Michael Jones</td>
+                                <td class="p-3 text-slate-400">michaeljones@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Home & Kitchen</span></td>
+                                <td class="p-3 text-slate-300">Toaster</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">6</td>
+                                <td class="p-3 text-right text-slate-300">$14.82</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$88.92</td>
+                                <td class="p-3 text-slate-400">North</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10005</td>
+                                <td class="p-3 text-slate-400">2026-03-17</td>
+                                <td class="p-3 text-slate-200 font-semibold">Jessica Jones</td>
+                                <td class="p-3 text-slate-400">jessicajones@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Clothing</span></td>
+                                <td class="p-3 text-slate-300">Jacket</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">6</td>
+                                <td class="p-3 text-right text-slate-300">$162.86</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$977.16</td>
+                                <td class="p-3 text-slate-400">West</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10006</td>
+                                <td class="p-3 text-slate-400">2025-06-05</td>
+                                <td class="p-3 text-slate-200 font-semibold">Jane Davis</td>
+                                <td class="p-3 text-slate-400">janedavis@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Books</span></td>
+                                <td class="p-3 text-slate-300">Cookbook</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">4</td>
+                                <td class="p-3 text-right text-slate-300">$67.42</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$269.68</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10007</td>
+                                <td class="p-3 text-slate-400">2025-09-15</td>
+                                <td class="p-3 text-slate-200 font-semibold">John Johnson</td>
+                                <td class="p-3 text-slate-400">johnjohnson@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Home & Kitchen</span></td>
+                                <td class="p-3 text-slate-300">Dinnerware Set</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">1</td>
+                                <td class="p-3 text-right text-slate-300">$203.50</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$203.50</td>
+                                <td class="p-3 text-slate-400">West</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10008</td>
+                                <td class="p-3 text-slate-400">2025-04-14</td>
+                                <td class="p-3 text-slate-200 font-semibold">David Rodriguez</td>
+                                <td class="p-3 text-slate-400">davidrodriguez@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Home & Kitchen</span></td>
+                                <td class="p-3 text-slate-300">Air Fryer</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">10</td>
+                                <td class="p-3 text-right text-slate-300">$113.72</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$1137.20</td>
+                                <td class="p-3 text-slate-400">North</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10009</td>
+                                <td class="p-3 text-slate-400">2025-06-29</td>
+                                <td class="p-3 text-slate-200 font-semibold">Robert Garcia</td>
+                                <td class="p-3 text-slate-400">robertgarcia@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Books</span></td>
+                                <td class="p-3 text-slate-300">Cookbook</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">8</td>
+                                <td class="p-3 text-right text-slate-300">$315.76</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$2526.08</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10010</td>
+                                <td class="p-3 text-slate-400">2025-10-07</td>
+                                <td class="p-3 text-slate-200 font-semibold">David Jones</td>
+                                <td class="p-3 text-slate-400">davidjones@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Home & Kitchen</span></td>
+                                <td class="p-3 text-slate-300">Toaster</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">3</td>
+                                <td class="p-3 text-right text-slate-300">$210.67</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$632.01</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10011</td>
+                                <td class="p-3 text-slate-400">2025-03-01</td>
+                                <td class="p-3 text-slate-200 font-semibold">Jessica Jones</td>
+                                <td class="p-3 text-slate-400">jessicajones@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Running Shoes</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">4</td>
+                                <td class="p-3 text-right text-slate-300">$18.34</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$73.36</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10012</td>
+                                <td class="p-3 text-slate-400">2025-05-28</td>
+                                <td class="p-3 text-slate-200 font-semibold">Sarah Jones</td>
+                                <td class="p-3 text-slate-400">sarahjones@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Camping Tent</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">3</td>
+                                <td class="p-3 text-right text-slate-300">$84.57</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$253.71</td>
+                                <td class="p-3 text-slate-400">West</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10013</td>
+                                <td class="p-3 text-slate-400">2025-10-24</td>
+                                <td class="p-3 text-slate-200 font-semibold">Michael Garcia</td>
+                                <td class="p-3 text-slate-400">michaelgarcia@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Books</span></td>
+                                <td class="p-3 text-slate-300">Science Textbook</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">8</td>
+                                <td class="p-3 text-right text-slate-300">$466.63</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$3733.04</td>
+                                <td class="p-3 text-slate-400">North</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10015</td>
+                                <td class="p-3 text-slate-400">2025-05-09</td>
+                                <td class="p-3 text-slate-200 font-semibold">Emily Rodriguez</td>
+                                <td class="p-3 text-slate-400">emilyrodriguez@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Running Shoes</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">5</td>
+                                <td class="p-3 text-right text-slate-300">$110.17</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$550.85</td>
+                                <td class="p-3 text-slate-400">West</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10016</td>
+                                <td class="p-3 text-slate-400">2025-09-15</td>
+                                <td class="p-3 text-slate-200 font-semibold">James Wilson</td>
+                                <td class="p-3 text-slate-400">jameswilson@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Clothing</span></td>
+                                <td class="p-3 text-slate-300">Jeans</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">10</td>
+                                <td class="p-3 text-right text-slate-300">$369.62</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$3696.20</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10017</td>
+                                <td class="p-3 text-slate-400">2025-09-10</td>
+                                <td class="p-3 text-slate-200 font-semibold">James Davis</td>
+                                <td class="p-3 text-slate-400">jamesdavis@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Yoga Mat</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">3</td>
+                                <td class="p-3 text-right text-slate-300">$70.73</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$212.19</td>
+                                <td class="p-3 text-slate-400">South</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10018</td>
+                                <td class="p-3 text-slate-400">2026-04-23</td>
+                                <td class="p-3 text-slate-200 font-semibold">Robert Garcia</td>
+                                <td class="p-3 text-slate-400">robertgarcia@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Sports & Outdoors</span></td>
+                                <td class="p-3 text-slate-300">Yoga Mat</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">10</td>
+                                <td class="p-3 text-right text-slate-300">$175.60</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$1756.00</td>
+                                <td class="p-3 text-slate-400">North</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10019</td>
+                                <td class="p-3 text-slate-400">2026-04-06</td>
+                                <td class="p-3 text-slate-200 font-semibold">James Smith</td>
+                                <td class="p-3 text-slate-400">jamessmith@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Electronics</span></td>
+                                <td class="p-3 text-slate-300">Wireless Headphones</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">8</td>
+                                <td class="p-3 text-right text-slate-300">$356.32</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$2850.56</td>
+                                <td class="p-3 text-slate-400">East</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10020</td>
+                                <td class="p-3 text-slate-400">2025-06-09</td>
+                                <td class="p-3 text-slate-200 font-semibold">James Johnson</td>
+                                <td class="p-3 text-slate-400">jamesjohnson@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Clothing</span></td>
+                                <td class="p-3 text-slate-300">T-Shirt</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">4</td>
+                                <td class="p-3 text-right text-slate-300">$270.92</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$1083.68</td>
+                                <td class="p-3 text-slate-400">North</td>
+                            </tr>
+                            <tr class="hover:bg-slate-900/50 transition">
+                                <td class="p-3 font-mono font-medium text-blue-400">TXN-10021</td>
+                                <td class="p-3 text-slate-400">2025-09-14</td>
+                                <td class="p-3 text-slate-200 font-semibold">Michael Rodriguez</td>
+                                <td class="p-3 text-slate-400">michaelrodriguez@example.com</td>
+                                <td class="p-3"><span class="px-2 py-0.5 bg-slate-800 border border-slate-700 text-slate-300 rounded-md">Home & Kitchen</span></td>
+                                <td class="p-3 text-slate-300">Coffee Maker</td>
+                                <td class="p-3 text-right text-slate-300 font-medium">2</td>
+                                <td class="p-3 text-right text-slate-300">$257.84</td>
+                                <td class="p-3 text-right text-emerald-400 font-semibold">$515.68</td>
+                                <td class="p-3 text-slate-400">East</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Embedded cleaned datasets
+        const rawCsvContent = `{csv_string}`;
+        const rawExcelBase64 = "{excel_base64}";
+
+        // Client-side download handler for CSV
+        function downloadCleanedCsv() {{
+            const blob = new Blob([rawCsvContent], {{ type: 'text/csv;charset=utf-8;' }});
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.setAttribute("href", url);
+            link.setAttribute("download", "cleaned_sales_data.csv");
+            link.style.visibility = 'hidden';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }}
+
+        // Client-side download handler for Excel
+        function downloadExcelReport() {{
+            if (!rawExcelBase64) {{
+                alert("Excel report data is not available. Please run via CLI or upload again.");
+                return;
+            }}
+            const byteCharacters = atob(rawExcelBase64);
+            const byteNumbers = new Array(byteCharacters.length);
+            for (let i = 0; i < byteCharacters.length; i++) {{
+                byteNumbers[i] = byteCharacters.charCodeAt(i);
+            }}
+            const byteArray = new Uint8Array(byteNumbers);
+            const blob = new Blob([byteArray], {{ type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }});
+            
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.setAttribute("href", url);
+            link.setAttribute("download", "sales_report.xlsx");
+            link.style.visibility = 'hidden';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }}
+
+        // Load data payload
+        const data = {"cat_labels": ["Home & Kitchen", "Sports & Outdoors", "Books", "Clothing", "Electronics"], "cat_values": [352459.46, 280556.42, 279528.62, 266350.48, 248168.73], "reg_labels": ["South", "East", "North", "West"], "reg_values": [374385.88, 364858.01, 345034.93, 342784.89], "trend_labels": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05"], "trend_values": [81710.82, 75439.14, 60513.45, 55447.15, 89986.66, 84790.13, 87033.91, 92989.72, 126059.84, 94816.5, 50314.45, 93857.11, 102386.47, 90825.02, 108254.11, 86915.45, 45723.78], "metrics": {"total_revenue": 1427063.71, "total_orders": 977, "units_sold": 5434, "avg_order_value": 1460.66, "initial_dq_score": 86.12, "final_dq_score": 100.0, "raw_nulls": 828, "raw_duplicates": 40, "raw_invalid_emails": 36, "raw_inconsistent_dates": 637, "cleaned_rows": 977, "raw_rows": 1049}};
+        
+        // Render KPI Texts
+        document.getElementById('raw-rows-val').innerText = data.metrics.raw_rows.toLocaleString();
+        document.getElementById('cleaned-rows-val').innerText = data.metrics.cleaned_rows.toLocaleString();
+        document.getElementById('dq-score-val').innerText = data.metrics.final_dq_score + '%';
+        document.getElementById('initial-dq-score-val').innerText = data.metrics.initial_dq_score + '%';
+        
+        // Quality Circular Ring
+        const ring = document.getElementById('quality-ring');
+        const percentage = data.metrics.final_dq_score;
+        const radius = 54;
+        const circumference = 2 * Math.PI * radius;
+        const offset = circumference - (percentage / 100) * circumference;
+        ring.style.strokeDashoffset = offset;
+        
+        document.getElementById('kpi-rev').innerText = '$' + data.metrics.total_revenue.toLocaleString('en-US', {{minimumFractionDigits: 2, maximumFractionDigits: 2}});
+        document.getElementById('kpi-orders').innerText = data.metrics.total_orders.toLocaleString();
+        document.getElementById('kpi-units').innerText = data.metrics.units_sold.toLocaleString();
+        document.getElementById('kpi-avg-units').innerText = (data.metrics.units_sold / data.metrics.total_orders).toFixed(1) + ' units/txn';
+        document.getElementById('kpi-aov').innerText = '$' + data.metrics.avg_order_value.toLocaleString('en-US', {{minimumFractionDigits: 2, maximumFractionDigits: 2}});
+
+        // Chart.js Theme Defaults
+        Chart.defaults.color = '#94a3b8';
+        Chart.defaults.font.family = 'Inter';
+        
+        // Chart 1: Sales Trend (Line Chart)
+        const ctxTrend = document.getElementById('trendChart').getContext('2d');
+        new Chart(ctxTrend, {{
+            type: 'line',
+            data: {{
+                labels: data.trend_labels,
+                datasets: [{{
+                    label: 'Revenue ($)',
+                    data: data.trend_values,
+                    borderColor: '#3b82f6',
+                    backgroundColor: 'rgba(59, 130, 246, 0.05)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.3,
+                    pointBackgroundColor: '#3b82f6',
+                    pointBorderColor: '#fff',
+                    pointHoverRadius: 6
+                }}]
+            }},
+            options: {{
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {{
+                    legend: {{ display: false }}
+                }},
+                scales: {{
+                    x: {{ grid: {{ color: 'rgba(255,255,255,0.03)' }} }},
+                    y: {{ grid: {{ color: 'rgba(255,255,255,0.03)' }} }}
+                }}
+            }}
+        }});
+
+        // Chart 2: Category Distribution (Bar Chart)
+        const ctxCat = document.getElementById('categoryChart').getContext('2d');
+        new Chart(ctxCat, {{
+            type: 'bar',
+            data: {{
+                labels: data.cat_labels,
+                datasets: [{{
+                    data: data.cat_values,
+                    backgroundColor: [
+                        'rgba(139, 92, 246, 0.75)',
+                        'rgba(59, 130, 246, 0.75)',
+                        'rgba(16, 185, 129, 0.75)',
+                        'rgba(245, 158, 11, 0.75)',
+                        'rgba(236, 72, 153, 0.75)'
+                    ],
+                    borderColor: 'rgba(255, 255, 255, 0.05)',
+                    borderWidth: 1,
+                    borderRadius: 6
+                }}]
+            }},
+            options: {{
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {{
+                    legend: {{ display: false }}
+                }},
+                scales: {{
+                    x: {{ grid: {{ display: false }} }},
+                    y: {{ grid: {{ color: 'rgba(255,255,255,0.03)' }} }}
+                }}
+            }}
+        }});
+
+        // Chart 3: Region Distribution (Doughnut Chart)
+        const ctxReg = document.getElementById('regionChart').getContext('2d');
+        new Chart(ctxReg, {{
+            type: 'doughnut',
+            data: {{
+                labels: data.reg_labels,
+                datasets: [{{
+                    data: data.reg_values,
+                    backgroundColor: [
+                        'rgba(59, 130, 246, 0.8)',
+                        'rgba(99, 102, 241, 0.8)',
+                        'rgba(16, 185, 129, 0.8)',
+                        'rgba(245, 158, 11, 0.8)'
+                    ],
+                    borderWidth: 2,
+                    borderColor: '#1e293b'
+                }}]
+            }},
+            options: {{
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {{
+                    legend: {{ position: 'right', labels: {{ boxWidth: 12, padding: 16 }} }}
+                }},
+                cutout: '65%'
+            }}
+        }});
+
+        // Chart 4: Quality Stats (Horizontal Bar Chart)
+        const ctxQual = document.getElementById('qualityChart').getContext('2d');
+        const qMetrics = data.metrics;
+        new Chart(ctxQual, {{
+            type: 'bar',
+            data: {{
+                labels: ['Duplicates Removed', 'Missing Values Imputed', 'Emails Standardized', 'Date Formats Fixed'],
+                datasets: [{{
+                    data: [
+                        qMetrics.raw_duplicates, 
+                        qMetrics.raw_nulls, 
+                        qMetrics.raw_invalid_emails, 
+                        qMetrics.raw_inconsistent_dates
+                    ],
+                    backgroundColor: 'rgba(239, 68, 68, 0.65)',
+                    borderColor: 'rgba(239, 68, 68, 0.8)',
+                    borderWidth: 1,
+                    borderRadius: 4
+                }}]
+            }},
+            options: {{
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {{
+                    legend: {{ display: false }}
+                }},
+                scales: {{
+                    x: {{ grid: {{ color: 'rgba(255,255,255,0.03)' }} }},
+                    y: {{ grid: {{ display: false }} }}
+                }}
+            }}
+        }});
+    </script>
+</body>
+</html>
